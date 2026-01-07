@@ -1,0 +1,301 @@
+sku,product_name,category,active,list_price_raw,cost_raw,currency,weight_g
+SKU-10001,Product 1,Stationery,true,769,276,USD,4517
+SKU-10002,Product 2,Stationery,false,710, 257.76 ,USD,
+SKU-10003,Product 3,Electronics,true,268,$157.22,USD,1323
+SKU-10004,Product 4,Home,TRUE,1148.87,556,USD,
+SKU-10005,Product 5,Home,false,$554.01,221,USD,
+SKU-10006,Product 6,Apparel,true,234.78,88.71,USD,
+SKU-10007,Product 7,Services,true,546,373,USD,
+SKU-10008,Product 8,Office,TRUE,$763.80,430.52,USD,4612
+SKU-10009,Product 9,Stationery,true,823.11,$565.59,USD,592
+SKU-10010,Product 10,Stationery,false, 1096.20 ,632.37,USD,3808
+SKU-10011,Product 11,Apparel,false, 321.53 ,144.25,USD,
+SKU-10012,Product 12,Home,true,267.09,200.05,USD,
+SKU-10013,Product 13,Office,false,$509.48, 191.26 ,USD,
+SKU-10014,Product 14,Apparel,false,$866.26,$539.41,USD,
+SKU-10015,Product 15,Electroncs,true, 8.88 ,5.67,USD,
+SKU-10016,Product 16,Accessories,false,611.66,262.75,USD,
+SKU-10017,Product 17,Apparel,true,392.37,140.39,USD,695
+SKU-10018,Product 18,Electroncs,true,879.63, 594.99 ,USD,4553
+SKU-10019,Product 19,Stationery,false,321.74,224,USD,
+SKU-10020,Product 20,Electroncs,TRUE,1194.20,728.40,USD,2819
+SKU-10021,Product 21,Home,false,708,312.98,USD,
+SKU-10022,Product 22,Stationery,false,89.67,39.92,USD,
+SKU-10023,Product 23,Stationery,true,569.84,$378.29,USD,
+SKU-10024,Product 24,Home,true,$563.09,$361.30,USD,945
+SKU-10025,Product 25,Accessories,TRUE, 233.95 ,132.07,USD,
+SKU-10026,Product 26,Electroncs,true,970.59,672.02,USD,1986
+SKU-10027,Product 27,Electronics,true,$490.66,266.2,USD,
+SKU-10028,Product 28,Electroncs,false,345,217.43,USD,2480
+SKU-10029,Product 29,Services,true,1162.61, 676.26 ,USD,4400
+SKU-10030,Product 30,Home,false,72.97,40.36,USD,3357
+SKU-10031,Product 31,Electronics,false,1130.21,653,USD,
+SKU-10032,Product 32,Services,true,$383.06,174.03,USD,
+SKU-10033,Product 33,Office,false,382.83,249.13,USD,
+SKU-10034,Product 34,Home,true,$259.72,118.45,USD,
+SKU-10035,Product 35,Electroncs,true,366, 272.52 ,USD,898
+SKU-10036,Product 36,Accessories,TRUE,$321.04,226.62,USD,2858
+SKU-10037,Product 37,Apparel,true,826.56,$571.29,USD,2316
+SKU-10038,Product 38,Apparel,true,9, 6.08 ,USD,
+SKU-10039,Product 39,Accessories,false,16.56,$6.29,USD,4576
+SKU-10040,Product 40,Electronics,TRUE,518.60,190.19,USD,
+SKU-10041,Product 41,Accessories,true,937.24,659.49,USD,
+SKU-10042,Product 42,Kitchen,false,34.62,22.32,USD,2235
+SKU-10043,Product 43,Office,true,945.91,371.97,USD,
+SKU-10044,Product 44,Stationery,TRUE,$985.54,688.43,USD,
+SKU-10045,Product 45,Electroncs,TRUE,771.57,393.40,USD,2189
+sku-10046,Product 46,Kitchen,TRUE,698,$519.50,USD,4239
+SKU-10047,Product 47,Kitchen,true, 465.31 ,270.18,USD,
+SKU-10048,Product 48,Services,false,520.4,379,USD,
+SKU-10049,Product 49,Apparel,false,374.60,$192.30,USD,
+SKU-10050,Product 50,Kitchen,false,899.02,$377.24,USD,
+SKU-10051,Product 51,Office,TRUE,943, 559.46 ,USD,
+SKU-10052,Product 52,Services,true,106.33,59.14,USD,2592
+SKU-10053,Product 53,Office,false,968.84,396.20,USD,
+SKU-10054,Product 54,Kitchen,true,692.93,441,USD,
+SKU-10055,Product 55,Office,true, 266.52 ,179.01,USD,
+SKU-10056,Product 56,Electroncs,false,$164.34,88.06,USD,
+SKU-10057,Product 57,Electroncs,TRUE,978.93,691,USD,
+SKU-10058,Product 58,Electroncs,TRUE,314,$141.28,USD,
+SKU-10059,Product 59,Electroncs,true,346.45,158.91,USD,
+SKU-10060,Product 60,Office,TRUE,260.67,134.49,USD,
+SKU-10061,Product 61,Kitchen,TRUE,1135.54,$406.31,USD,
+SKU-10062,Product 62,Stationery,TRUE,648.17,$417.33,USD,
+SKU-10063,Product 63,Accessories,TRUE,406.67,252.81,USD,4425
+SKU-10064,Product 64,Home,false,$1088.78,638.85,USD,1538
+SKU-10065,Product 65,Services,TRUE,$315.89,151.92,USD,
+SKU-10066,Product 66,Electronics,TRUE,1002.72,539.59,USD,379
+sku-10067,Product 67,Accessories,true,1139.79,489,USD,4670
+SKU-10068,Product 68,Home,true,560.72,253.72,USD,
+SKU-10069,Product 69,Stationery,true, 693.08 ,494.31,USD,2039
+SKU-10070,Product 70,Home,false,838.15,$394.46,USD,
+SKU-10071,Product 71,Kitchen,TRUE,447.83,247.37,USD,
+SKU-10072,Product 72,Apparel,false,187.82, 78.97 ,USD,
+SKU-10073,Product 73,Stationery,true,$525.51, 337.59 ,USD,
+sku-10074,Product 74,Services,true, 734.35 ,$368.35,USD,
+SKU-10075,Product 75,Electroncs,true, 339.19 ,199.60,USD,
+SKU-10076,Product 76,Office,false,490,$280.70,USD,191
+SKU-10077,Product 77,Services,TRUE, 356.61 ,$182.50,USD,
+SKU-10078,Product 78,Stationery,true,425,$226.10,USD,
+SKU-10079,Product 79,Electroncs,false,$226.25,98.77,USD,
+sku-10080,Product 80,Electroncs,true,$276.84,116.76,USD,
+SKU-10081,Product 81,Office,true,838.41, 335.79 ,USD,
+SKU-10082,Product 82,Office,true,531.36,$225.16,USD,
+SKU-10083,Product 83,Apparel,true,757.19,281.25,USD,
+SKU-10084,Product 84,Kitchen,TRUE,717.37,$428.53,USD,
+SKU-10085,Product 85,Home,true,369,$221.37,USD,715
+SKU-10086,Product 86,Kitchen,TRUE,291, 166.47 ,USD,317
+SKU-10087,Product 87,Home,false,349.29,$161.75,USD,
+SKU-10088,Product 88,Stationery,false,965.67,$414.40,USD,1215
+SKU-10089,Product 89,Apparel,TRUE,76.27,50,USD,
+SKU-10090,Product 90,Electronics,TRUE,603,330,USD,261
+SKU-10091,Product 91,Electronics,false,278.56, 172.63 ,USD,
+SKU-10092,Product 92,Kitchen,false,625.16,329.39,USD,
+SKU-10093,Product 93,Accessories,TRUE,$492.98, 235.85 ,USD,
+SKU-10094,Product 94,Home,TRUE,48.85,18.82,USD,
+SKU-10095,Product 95,Electroncs,TRUE,1043, 558.26 ,USD,3671
+SKU-10096,Product 96,Office,false, 248.25 ,141.43,USD,
+SKU-10097,Product 97,Home,true,194.26,110.79,USD,3830
+SKU-10098,Product 98,Apparel,false,779,$320.63,USD,
+SKU-10099,Product 99,Electroncs,false,296.26,169.02,USD,
+SKU-10100,Product 100,Electronics,TRUE,411,273.45,USD,
+SKU-10101,Product 101,Services,TRUE, 590.12 , 241.62 ,USD,
+SKU-10102,Product 102,Kitchen,true,1044.17,$775.10,USD,
+SKU-10103,Product 103,Accessories,TRUE,570.21,407.91,USD,
+SKU-10104,Product 104,Electroncs,TRUE,1044.29,730.66,USD,1314
+SKU-10105,Product 105,Kitchen,false,566.04,$417.56,USD,
+SKU-10106,Product 106,Office,false,1145.20,687.94,USD,2404
+SKU-10107,Product 107,Home,TRUE,897.39,$469.86,USD,287
+SKU-10108,Product 108,Kitchen,true,392.63,$146.23,USD,1525
+SKU-10109,Product 109,Stationery,TRUE,214.21,127.20,USD,
+sku-10110,Product 110,Office,TRUE,308,139.48,USD,
+SKU-10111,Product 111,Apparel,TRUE,1185.24,556.66,USD,
+SKU-10112,Product 112,Apparel,false,$132.45,66.56,USD,
+SKU-10113,Product 113,Electronics,false,14,10.22,USD,2394
+SKU-10114,Product 114,Apparel,false,730.44,358.59,USD,
+sku-10115,Product 115,Office,true, 121.11 ,72,USD,
+SKU-10116,Product 116,Electroncs,TRUE, 395.43 ,204.12,USD,
+SKU-10117,Product 117,Apparel,false,1097.29,798.47,USD,3886
+SKU-10118,Product 118,Kitchen,false,$173.20,127.58,USD,
+SKU-10119,Product 119,Apparel,false,$646.20,343,USD,3093
+SKU-10120,Product 120,Electroncs,TRUE,811.43,437.03,USD,
+SKU-10121,Product 121,Kitchen,true,989.51,706.27,USD,
+SKU-10122,Product 122,Kitchen,TRUE,$143.76,63.82,USD,
+SKU-10123,Product 123,Home,TRUE,706,452.85,USD,2341
+SKU-10124,Product 124,Stationery,TRUE,829.89,362,USD,
+SKU-10125,Product 125,Home,TRUE,433.62,220.82,USD,4941
+SKU-10126,Product 126,Stationery,true,65.44, 31.63 ,USD,4853
+SKU-10127,Product 127,Electronics,TRUE,976.6,432.83,USD,
+SKU-10128,Product 128,Electronics,true,304.53,127.84,USD,
+SKU-10129,Product 129,Kitchen,false,391.91,164.48,USD,
+SKU-10130,Product 130,Electronics,false,618.32,243.38,USD,
+SKU-10131,Product 131,Office,TRUE,$552.36,406.32,USD,3683
+SKU-10132,Product 132,Accessories,TRUE,1079, 516.97 ,USD,
+SKU-10133,Product 133,Kitchen,true,1193.58,671.06,USD,
+SKU-10134,Product 134,Kitchen,TRUE,1039.26,$542.52,USD,
+SKU-10135,Product 135,Accessories,false,514.98,317.25,USD,749
+SKU-10136,Product 136,Accessories,false,521.09,337.58,USD,
+SKU-10137,Product 137,Kitchen,false,805.67,$414.37,USD,
+SKU-10138,Product 138,Office,true,128.8,$71.22,USD,
+SKU-10139,Product 139,Kitchen,false,142.29,65.66,USD,4610
+SKU-10140,Product 140,Electronics,true,$732.75,449.27,USD,
+SKU-10141,Product 141,Kitchen,true,12.30,8,USD,301
+SKU-10142,Product 142,Services,true,$896.60,390,USD,
+SKU-10143,Product 143,Electronics,false,106.52,$39.52,USD,
+SKU-10144,Product 144,Electroncs,true,$730.46,376.68,USD,
+SKU-10145,Product 145,Electronics,true,634.69,300.44,USD,
+SKU-10146,Product 146,Kitchen,true,350.89, 139.65 ,USD,
+SKU-10147,Product 147,Kitchen,false,672.67,415.18,USD,
+SKU-10148,Product 148,Kitchen,TRUE,693.03,401.51,USD,2710
+SKU-10149,Product 149,Services,true,$962.58,574.90,USD,
+SKU-10150,Product 150,Services,true,$483.54,184.45,USD,
+SKU-10151,Product 151,Services,TRUE,141,78.26,USD,1259
+SKU-10152,Product 152,Accessories,false,127.85,57.84,USD,
+SKU-10153,Product 153,Services,false,$906.56,$592.85,USD,
+SKU-10154,Product 154,Services,false,759.51, 507.76 ,USD,358
+SKU-10155,Product 155,Home,false, 445.64 ,$207.15,USD,
+SKU-10156,Product 156,Stationery,TRUE,1145, 739.38 ,USD,
+SKU-10157,Product 157,Home,false,128,91.32,USD,
+SKU-10158,Product 158,Apparel,TRUE,$631.26,$374.92,USD,4947
+SKU-10159,Product 159,Home,false,948,$577.34,USD,4987
+SKU-10160,Product 160,Services,TRUE,403.37,235,USD,3260
+SKU-10161,Product 161,Kitchen,false,716.07,519.29,USD,4362
+SKU-10162,Product 162,Services,TRUE,777.00,403.54,USD,4033
+SKU-10163,Product 163,Home,false,275.72,111.67,USD,4363
+SKU-10164,Product 164,Kitchen,true,796.01,557.65,USD,
+SKU-10165,Product 165,Stationery,TRUE,528,271.58,USD,3727
+SKU-10166,Product 166,Office,true,$643.14,304.71,USD,
+SKU-10167,Product 167,Kitchen,true,924.48,611.31,USD,
+SKU-10168,Product 168,Home,false,67.35,36.52,USD,2385
+SKU-10169,Product 169,Accessories,TRUE,916.92,420.97,USD,
+SKU-10170,Product 170,Services,true,$1116.91,576.28,USD,1889
+SKU-10171,Product 171,Services,true,385.83,$150.33,USD,
+SKU-10172,Product 172,Electronics,true,998.18,652.35,USD,
+SKU-10173,Product 173,Apparel,true,$1128.57,669.87,USD,
+SKU-10174,Product 174,Office,false, 953.71 ,508,USD,4760
+sku-10175,Product 175,Services,true, 863.66 ,402.90,USD,
+SKU-10176,Product 176,Electroncs,false, 1169.71 ,$441.06,USD,3901
+SKU-10177,Product 177,Electronics,TRUE,764.63,$567.67,USD,
+SKU-10178,Product 178,Electroncs,TRUE,883.55,426.76,USD,
+SKU-10179,Product 179,Office,true,$576.84,243.95,USD,1684
+SKU-10180,Product 180,Electroncs,TRUE,$382.14,181.15,USD,
+SKU-10181,Product 181,Services,TRUE,431.58,$285.85,USD,
+SKU-10182,Product 182,Accessories,TRUE,530,$388.63,USD,
+SKU-10183,Product 183,Accessories,false,$962.37,616.72,USD,
+SKU-10184,Product 184,Accessories,false,$358.29,$189.31,USD,
+SKU-10185,Product 185,Electronics,true,1197,$550.77,USD,
+SKU-10186,Product 186,Office,true,816.90,597.25,USD,
+SKU-10187,Product 187,Office,TRUE,$462.51,266.82,USD,4751
+SKU-10188,Product 188,Stationery,true,637.70,324.73,USD,
+SKU-10189,Product 189,Office,true,1096.68,$435.50,USD,4073
+SKU-10190,Product 190,Office,true,151.55,104.74,USD,
+SKU-10191,Product 191,Apparel,true,420,157.97,USD,
+SKU-10192,Product 192,Accessories,true,612.96,244.29,USD,
+SKU-10193,Product 193,Home,true,$445.85,299.37,USD,
+SKU-10194,Product 194,Accessories,TRUE,495,$254.78,USD,
+SKU-10195,Product 195,Accessories,true,$158.36,107.94,USD,503
+SKU-10196,Product 196,Stationery,TRUE,624.13, 294.37 ,USD,2376
+SKU-10197,Product 197,Accessories,false,$304.47, 183.91 ,USD,
+SKU-10198,Product 198,Services,false,206.52,150.07,USD,715
+SKU-10199,Product 199,Stationery,false,$1138.51,749,USD,
+SKU-10200,Product 200,Stationery,false,$656.97, 398.63 ,USD,540
+SKU-10201,Product 201,Accessories,TRUE,530.33,$288.34,USD,
+SKU-10202,Product 202,Services,true, 161.27 ,$80.35,USD,2080
+SKU-10203,Product 203,Kitchen,true,120.69,56.25,USD,
+SKU-10204,Product 204,Electroncs,TRUE, 866.75 ,$369.18,USD,239
+SKU-10205,Product 205,Stationery,false,$1134.55,626.47,USD,
+SKU-10206,Product 206,Electroncs,true,1059.4,$648.04,USD,
+SKU-10207,Product 207,Electronics,false, 442.10 ,$226.05,USD,2414
+SKU-10208,Product 208,Home,true,466.69,$247.41,USD,
+SKU-10209,Product 209,Electroncs,TRUE, 1127.04 ,734.81,USD,
+SKU-10210,Product 210,Electroncs,true,$402.98,217,USD,
+SKU-10211,Product 211,Services,false,1188.79, 767.63 ,USD,
+SKU-10212,Product 212,Home,TRUE, 572.50 ,204.18,USD,
+SKU-10213,Product 213,Stationery,false,572.14, 421.57 ,USD,
+SKU-10214,Product 214,Stationery,true, 866.81 ,571,USD,1612
+SKU-10215,Product 215,Stationery,TRUE, 532.04 ,275,USD,
+SKU-10216,Product 216,Electroncs,TRUE,874.25, 552.80 ,USD,
+SKU-10217,Product 217,Electroncs,TRUE,1148,613.01,USD,
+SKU-10218,Product 218,Apparel,true,583.6,427.74,USD,
+SKU-10219,Product 219,Services,false,252.7,159.71,USD,
+SKU-10220,Product 220,Kitchen,TRUE,150.64,93.49,USD,2429
+SKU-10221,Product 221,Office,false,$348.72, 221.67 ,USD,
+SKU-10222,Product 222,Home,false,329,189.11,USD,
+SKU-10223,Product 223,Home,TRUE,$1086.70, 478.44 ,USD,1176
+SKU-10224,Product 224,Office,TRUE,1157,857.97,USD,
+SKU-10225,Product 225,Stationery,false,346,129.31,USD,355
+SKU-10226,Product 226,Electronics,TRUE,504.37,345.51,USD,2421
+SKU-10227,Product 227,Services,TRUE, 16.07 ,9,USD,
+SKU-10228,Product 228,Apparel,true,1067.67,$431.00,USD,
+SKU-10229,Product 229,Apparel,false,312,132.62,USD,
+SKU-10230,Product 230,Accessories,true, 620.76 ,238.8,USD,
+SKU-10231,Product 231,Services,TRUE, 463.37 , 244.98 ,USD,
+SKU-10232,Product 232,Office,TRUE,434.66,193,USD,
+SKU-10233,Product 233,Stationery,true,145.31, 104.11 ,USD,
+SKU-10234,Product 234,Office,false,1186.66,592.68,USD,
+SKU-10235,Product 235,Office,false,906,634.16,USD,4671
+SKU-10236,Product 236,Electroncs,true,78.80,44.84,USD,3669
+SKU-10237,Product 237,Electroncs,TRUE,817.95, 520.84 ,USD,
+SKU-10238,Product 238,Apparel,false,550.87,$205.53,USD,
+SKU-10239,Product 239,Home,false,265.39,100.64,USD,
+SKU-10240,Product 240,Kitchen,TRUE,42.92,$22.04,USD,
+SKU-10241,Product 241,Accessories,false,100.9,74.23,USD,
+SKU-10242,Product 242,Electronics,true,636.97, 408.39 ,USD,
+SKU-10243,Product 243,Services,true,$640.66,435.23,USD,974
+SKU-10244,Product 244,Electronics,true,972.33,503.37,USD,
+SKU-10245,Product 245,Electronics,TRUE,$719.35, 454.14 ,USD,512
+SKU-10246,Product 246,Services,false, 607.16 ,282,USD,2676
+SKU-10247,Product 247,Stationery,TRUE,$365.61,148.91,USD,
+SKU-10248,Product 248,Office,true,1094.34,657.04,USD,
+SKU-10249,Product 249,Kitchen,true,385.89, 199.32 ,USD,
+SKU-10250,Product 250,Electronics,false,$1029.76,$419.88,USD,4391
+SKU-10251,Product 251,Home,TRUE,469.16,212.06,USD,1610
+SKU-10252,Product 252,Home,true,325.81, 201.83 ,USD,4628
+SKU-10253,Product 253,Electronics,true,577.88,403.24,USD,
+SKU-10254,Product 254,Stationery,TRUE,1199.49, 649.61 ,USD,
+SKU-10255,Product 255,Services,false,562.17, 342.64 ,USD,
+SKU-10256,Product 256,Stationery,false,1097.62,$546.92,USD,
+SKU-10257,Product 257,Stationery,TRUE, 865.41 ,405.08,USD,
+SKU-10258,Product 258,Office,false,1132, 549.26 ,USD,
+SKU-10259,Product 259,Office,true,955.0, 398.91 ,USD,
+SKU-10260,Product 260,Electronics,true,$45.42,31.28,USD,1945
+SKU-10261,Product 261,Services,true,850,300,USD,
+SKU-10262,Product 262,Electronics,true, 587.99 ,$207.35,USD,2398
+SKU-10263,Product 263,Accessories,true,605.15, 380.73 ,USD,2024
+SKU-10264,Product 264,Kitchen,true,$745.64,$336.26,USD,4678
+SKU-10265,Product 265,Home,false,1188.33,523,USD,309
+SKU-10266,Product 266,Electronics,false,489.31, 245.08 ,USD,
+SKU-10267,Product 267,Home,false,942.33,543.10,USD,
+SKU-10268,Product 268,Apparel,false, 328.96 ,236.74,USD,2626
+SKU-10269,Product 269,Kitchen,true,$1153.96, 674.85 ,USD,
+SKU-10270,Product 270,Accessories,false,814, 460.94 ,USD,2883
+SKU-10271,Product 271,Kitchen,TRUE,121.73,$53.91,USD,
+SKU-10272,Product 272,Accessories,false, 277.63 ,$158.59,USD,2469
+SKU-10273,Product 273,Accessories,false,$857.16,$328.13,USD,799
+SKU-10274,Product 274,Home,true,1131.84,$597.49,USD,
+SKU-10275,Product 275,Electroncs,true, 617.37 ,241.59,USD,3205
+SKU-10276,Product 276,Electroncs,true, 353.76 ,178.69,USD,3168
+SKU-10277,Product 277,Home,true,$170.91,$80.41,USD,4016
+SKU-10278,Product 278,Office,false,436, 317.67 ,USD,
+SKU-10279,Product 279,Kitchen,TRUE,$13.09,$6.65,USD,4919
+SKU-10280,Product 280,Office,TRUE,364.02,$215.24,USD,
+SKU-10281,Product 281,Stationery,TRUE,$883.17,532.69,USD,
+SKU-10282,Product 282,Electroncs,true,141, 81.21 ,USD,
+SKU-10283,Product 283,Home,TRUE,255,170.97,USD,2530
+SKU-10284,Product 284,Kitchen,true,$306.95, 126.36 ,USD,
+SKU-10285,Product 285,Kitchen,false,643.57,462.98,USD,
+SKU-10286,Product 286,Services,true,767,294.76,USD,
+sku-10287,Product 287,Apparel,true, 1159.03 , 605.22 ,USD,
+SKU-10288,Product 288,Electroncs,true,$692.41,365.81,USD,
+SKU-10289,Product 289,Accessories,TRUE,$502.09, 368.88 ,USD,
+SKU-10290,Product 290,Office,TRUE,582.10,314.60,USD,992
+SKU-10291,Product 291,Accessories,false,1019.77,621.23,USD,
+SKU-10292,Product 292,Kitchen,false,674.02,494,USD,
+SKU-10293,Product 293,Kitchen,TRUE,39.88,23.75,USD,
+SKU-10294,Product 294,Electroncs,true,$971.43,364.31,USD,
+SKU-10295,Product 295,Services,false,$806.49,$440.18,USD,
+SKU-10296,Product 296,Apparel,false, 425.62 ,226,USD,2615
+SKU-10297,Product 297,Accessories,false,$290.09, 115.10 ,USD,
+SKU-10298,Product 298,Accessories,false,510.53,$278.07,USD,
+SKU-10299,Product 299,Electronics,TRUE,1011.17,604.44,USD,
+SKU-10300,Product 300,Office,TRUE,785.42, 403.43 ,USD,

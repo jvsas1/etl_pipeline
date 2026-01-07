@@ -1,0 +1,6 @@
+Processed_Data/
+Database/
+*.db
+venv/
+__pycache__/
+*.pyc

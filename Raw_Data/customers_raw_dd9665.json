@@ -1,0 +1,8746 @@
+[
+  {
+    "customer_id": "CUST-00001",
+    "full_name": "Customer 1",
+    "email": "customer1@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8492"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00002",
+    "full_name": "Customer 2",
+    "email": "customer2@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7010"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "81046"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00003",
+    "full_name": "Customer 3",
+    "email": "customer3@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5055"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "49021"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00004",
+    "full_name": "Customer 4",
+    "email": "customer4@example.com",
+    "created_at": "2023-12-23",
+    "phones": [
+      "+1-555-2923"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "41056"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00005",
+    "full_name": "Customer 5",
+    "email": "customer5@example.com",
+    "created_at": "2023-06-19",
+    "phones": [
+      "+1-555-4390"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00006",
+    "full_name": "Customer 6",
+    "email": "customer6@example.com",
+    "created_at": "12/21/2024",
+    "phones": [
+      "+1-555-5380"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "77425"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00007",
+    "full_name": "Customer 7",
+    "email": "customer7@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "27392"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00008",
+    "full_name": "Customer 8",
+    "email": "customer8@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3329"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00009",
+    "full_name": "Customer 9",
+    "email": "customer9@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2525"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00010",
+    "full_name": "Customer 10",
+    "email": "customer10@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00011",
+    "full_name": "Customer 11",
+    "email": "customer11@example.com",
+    "created_at": "07/01/2024",
+    "phones": [
+      "+1-555-8039"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00012",
+    "full_name": "Customer 12",
+    "email": "customer12@example.com",
+    "created_at": "10/18/2023",
+    "phones": [
+      "+1-555-3139"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00013",
+    "full_name": "Customer 13",
+    "email": "customer13@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8529"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "12134"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00014",
+    "full_name": "Customer 14",
+    "email": "customer14@example.com",
+    "created_at": "01/01/2023",
+    "phones": [
+      "+1-555-3161"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00015",
+    "full_name": "Customer 15",
+    "email": "customer15@example.com",
+    "created_at": "11/01/2024",
+    "phones": [
+      "+1-555-7092"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "97098"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00016",
+    "full_name": "Customer 16",
+    "email": "customer16@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4836"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "66260"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00017",
+    "full_name": "Customer 17",
+    "email": "customer17@example.com",
+    "created_at": "2023-08-07",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00018",
+    "full_name": "Customer 18",
+    "email": "customer18@example.com",
+    "created_at": "2024-12-13",
+    "phones": [
+      "+1-555-7919"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00019",
+    "full_name": "Customer 19",
+    "email": "customer19@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2690"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00020",
+    "full_name": "Customer 20",
+    "email": "customer20@example.com",
+    "created_at": "2024-01-27",
+    "phones": [
+      "+1-555-3340"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "18966"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00021",
+    "full_name": "Customer 21",
+    "email": "customer21@example.com",
+    "created_at": "2023-12-26",
+    "phones": [
+      "+1-555-3480"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00022",
+    "full_name": "Customer 22",
+    "email": "customer22@example.com",
+    "created_at": "2023-04-13",
+    "phones": [
+      "+1-555-7291"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00023",
+    "full_name": "Customer 23",
+    "email": "customer23@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00024",
+    "full_name": "Customer 24",
+    "email": "customer24@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7418"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "48737"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00025",
+    "full_name": "Customer 25",
+    "email": "customer25@example.com",
+    "created_at": "2024-01-31",
+    "phones": [
+      "+1-555-2163"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "79243"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00026",
+    "full_name": "Customer 26",
+    "email": "customer26@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9951"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "99514"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00027",
+    "full_name": "Customer 27",
+    "email": "customer27@example.com",
+    "created_at": "2023-01-18",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "38277"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00028",
+    "full_name": "Customer 28",
+    "email": "customer28@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7806"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00029",
+    "full_name": "Customer 29",
+    "email": "customer29@example.com",
+    "created_at": "03/27/2023",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "36633"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00030",
+    "full_name": "Customer 30",
+    "email": "customer30@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2083"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00031",
+    "full_name": "Customer 31",
+    "email": "customer31@example.com",
+    "created_at": "03/30/2023",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "90254"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00032",
+    "full_name": "Customer 32",
+    "email": "customer32@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "11487"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00033",
+    "full_name": "Customer 33",
+    "email": "customer33@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7092"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00034",
+    "full_name": "Customer 34",
+    "email": "customer34@example.com",
+    "created_at": "04/06/2025",
+    "phones": [
+      "+1-555-2046"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "44465"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00035",
+    "full_name": "Customer 35",
+    "email": "customer35@example.com",
+    "created_at": "2024-06-07",
+    "phones": [
+      "+1-555-3734"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "58193"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00036",
+    "full_name": "Customer 36",
+    "email": "customer36@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "76692"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00037",
+    "full_name": "Customer 37",
+    "email": "customer37@example.com",
+    "created_at": "02/17/2023",
+    "phones": [
+      "+1-555-3458"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "33456"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00038",
+    "full_name": "Customer 38",
+    "email": "customer38@example.com",
+    "created_at": "09/12/2023",
+    "phones": [
+      "+1-555-6241"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "45554"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00039",
+    "full_name": "Customer 39",
+    "email": "customer39@example.com",
+    "created_at": "2024-05-29",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "77603"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00040",
+    "full_name": "Customer 40",
+    "email": "customer40@example.com",
+    "created_at": "04/21/2024",
+    "phones": [
+      "+1-555-6090"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "52899"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00041",
+    "full_name": "Customer 41",
+    "email": "customer41@example.com",
+    "created_at": "07/25/2023",
+    "phones": [
+      "+1-555-5979"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "91620"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00042",
+    "full_name": "Customer 42",
+    "email": "customer42@example.com",
+    "created_at": "2024-08-28",
+    "phones": [
+      "+1-555-9954"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "42129"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00043",
+    "full_name": "Customer 43",
+    "email": "customer43@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1157"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "53911"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00044",
+    "full_name": "Customer 44",
+    "email": "customer44@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7878"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "74491"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00045",
+    "full_name": "Customer 45",
+    "email": "customer45@example.com",
+    "created_at": "2023-04-06",
+    "phones": [
+      "+1-555-9515"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00046",
+    "full_name": "Customer 46",
+    "email": "customer46@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "61688"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00047",
+    "full_name": "Customer 47",
+    "email": "customer47@example.com",
+    "created_at": "2024-11-09",
+    "phones": [
+      "+1-555-6161"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00048",
+    "full_name": "Customer 48",
+    "email": "customer48@example.com",
+    "created_at": "2023-10-06",
+    "phones": [
+      "+1-555-3230"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "86638"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00049",
+    "full_name": "Customer 49",
+    "email": "customer49@example.com",
+    "created_at": "04/05/2024",
+    "phones": [
+      "+1-555-2978"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00050",
+    "full_name": "Customer 50",
+    "email": "customer50@example.com",
+    "created_at": "04/19/2024",
+    "phones": [
+      "+1-555-2481"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00051",
+    "full_name": "Customer 51",
+    "email": "customer51@example.com",
+    "created_at": "05/27/2025",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00052",
+    "full_name": "Customer 52",
+    "email": "customer52@example.com",
+    "created_at": "11/03/2023",
+    "phones": [
+      "+1-555-3848"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00053",
+    "full_name": "Customer 53",
+    "email": "customer53@example.com",
+    "created_at": "2023-04-07",
+    "phones": [
+      "+1-555-3290"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "25919"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00054",
+    "full_name": "Customer 54",
+    "email": "customer54@example.com",
+    "created_at": "07/22/2023",
+    "phones": [
+      "+1-555-2376"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00055",
+    "full_name": "Customer 55",
+    "email": "customer55@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3110"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00056",
+    "full_name": "Customer 56",
+    "email": "customer56@example.com",
+    "created_at": "2024-04-17",
+    "phones": [
+      "+1-555-8096"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00057",
+    "full_name": "Customer 57",
+    "email": "customer57@example.com",
+    "created_at": "2024-11-30",
+    "phones": [
+      "+1-555-4066"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00058",
+    "full_name": "Customer 58",
+    "email": "customer58@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5835"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00059",
+    "full_name": "Customer 59",
+    "email": "customer59@example.com",
+    "created_at": "10/14/2023",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "36143"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00060",
+    "full_name": "Customer 60",
+    "email": "customer60@example.com",
+    "created_at": "12/31/2024",
+    "phones": [
+      "+1-555-8940"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00061",
+    "full_name": "Customer 61",
+    "email": "customer61@example.com",
+    "created_at": "01/27/2023",
+    "phones": [
+      "+1-555-1480"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "46822"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00062",
+    "full_name": "Customer 62",
+    "email": "customer62@example.com",
+    "created_at": "2025-02-24",
+    "phones": [
+      "+1-555-2640"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "42487"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00063",
+    "full_name": "Customer 63",
+    "email": "customer63@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7363"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "56504"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00064",
+    "full_name": "Customer 64",
+    "email": "customer64@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1462"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "56095"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00065",
+    "full_name": "Customer 65",
+    "email": "customer65@example.com",
+    "created_at": "2024-07-09",
+    "phones": [
+      "+1-555-2478"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "17362"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00066",
+    "full_name": "Customer 66",
+    "email": "customer66@example.com",
+    "created_at": "2024-06-23",
+    "phones": [
+      "+1-555-4300"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00067",
+    "full_name": "Customer 67",
+    "email": "customer67@example.com",
+    "created_at": "2023-03-02",
+    "phones": [
+      "+1-555-3320"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00068",
+    "full_name": "Customer 68",
+    "email": "customer68@example.com",
+    "created_at": "11/09/2024",
+    "phones": [
+      "+1-555-6514"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00069",
+    "full_name": "Customer 69",
+    "email": "customer69@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6198"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00070",
+    "full_name": "Customer 70",
+    "email": "customer70@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3086"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "33292"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00071",
+    "full_name": "Customer 71",
+    "email": "customer71@example.com",
+    "created_at": "09/08/2024",
+    "phones": [
+      "+1-555-4619"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "93839"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00072",
+    "full_name": "Customer 72",
+    "email": "customer72@example.com",
+    "created_at": "2023-12-06",
+    "phones": [
+      "+1-555-6234"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "32005"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00073",
+    "full_name": "Customer 73",
+    "email": "customer73@example.com",
+    "created_at": "2023-01-12",
+    "phones": [
+      "+1-555-2110"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00074",
+    "full_name": "Customer 74",
+    "email": "customer74@example.com",
+    "created_at": "01/31/2024",
+    "phones": [
+      "+1-555-3725"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00075",
+    "full_name": "Customer 75",
+    "email": "customer75@example.com",
+    "created_at": "2024-07-13",
+    "phones": [
+      "+1-555-4695"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00076",
+    "full_name": "Customer 76",
+    "email": "customer76@example.com",
+    "created_at": "01/21/2023",
+    "phones": [
+      "+1-555-2715"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00077",
+    "full_name": "Customer 77",
+    "email": "customer77@example.com",
+    "created_at": "2023-06-14",
+    "phones": [
+      "+1-555-2525"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00078",
+    "full_name": "Customer 78",
+    "email": "customer78@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3573"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "17019"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00079",
+    "full_name": "Customer 79",
+    "email": "customer79@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9849"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00080",
+    "full_name": "Customer 80",
+    "email": "customer80@example.com",
+    "created_at": "02/20/2023",
+    "phones": [
+      "+1-555-9043"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "30131"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00081",
+    "full_name": "Customer 81",
+    "email": "customer81@example.com",
+    "created_at": "03/31/2023",
+    "phones": [
+      "+1-555-8869"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "36171"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00082",
+    "full_name": "Customer 82",
+    "email": "customer82@example.com",
+    "created_at": "10/15/2024",
+    "phones": [
+      "+1-555-8758"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00083",
+    "full_name": "Customer 83",
+    "email": "customer83@example.com",
+    "created_at": "11/07/2024",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00084",
+    "full_name": "Customer 84",
+    "email": "customer84@example.com",
+    "created_at": "2024-01-26",
+    "phones": [
+      "+1-555-5313"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00085",
+    "full_name": "Customer 85",
+    "email": "customer85@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "97486"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00086",
+    "full_name": "Customer 86",
+    "email": "customer86@example.com",
+    "created_at": "07/08/2024",
+    "phones": [
+      "+1-555-4727"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "82561"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00087",
+    "full_name": "Customer 87",
+    "email": "customer87@example.com",
+    "created_at": "12/04/2024",
+    "phones": [
+      "+1-555-4860"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00088",
+    "full_name": "Customer 88",
+    "email": "customer88@example.com",
+    "created_at": "2025-05-24",
+    "phones": [
+      "+1-555-9467"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "84905"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00089",
+    "full_name": "Customer 89",
+    "email": "customer89@example.com",
+    "created_at": "2023-06-27",
+    "phones": [
+      "+1-555-3067"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00090",
+    "full_name": "Customer 90",
+    "email": "customer90@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00091",
+    "full_name": "Customer 91",
+    "email": "customer91@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6343"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00092",
+    "full_name": "Customer 92",
+    "email": "customer92@example.com",
+    "created_at": "2023-04-26",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "87061"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00093",
+    "full_name": "Customer 93",
+    "email": "customer93@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7732"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00094",
+    "full_name": "Customer 94",
+    "email": "customer94@example.com",
+    "created_at": "06/26/2023",
+    "phones": [
+      "+1-555-7581"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00095",
+    "full_name": "Customer 95",
+    "email": "customer95@example.com",
+    "created_at": "02/02/2025",
+    "phones": [
+      "+1-555-7102"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00096",
+    "full_name": "Customer 96",
+    "email": "customer96@example.com",
+    "created_at": "05/13/2025",
+    "phones": [
+      "+1-555-2609"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "39878"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00097",
+    "full_name": "Customer 97",
+    "email": "customer97@example.com",
+    "created_at": "04/25/2025",
+    "phones": [
+      "+1-555-7828"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "89295"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00098",
+    "full_name": "Customer 98",
+    "email": "customer98@example.com",
+    "created_at": "04/23/2025",
+    "phones": [
+      "+1-555-9462"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "59009"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00099",
+    "full_name": "Customer 99",
+    "email": "customer99@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9589"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "84537"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00100",
+    "full_name": "Customer 100",
+    "email": "customer100@example.com",
+    "created_at": "2025-06-15",
+    "phones": [
+      "+1-555-5087"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00101",
+    "full_name": "Customer 101",
+    "email": "customer101@example.com",
+    "created_at": "07/23/2023",
+    "phones": [
+      "+1-555-8605"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00102",
+    "full_name": "Customer 102",
+    "email": "customer102@example.com",
+    "created_at": "01/17/2024",
+    "phones": [
+      "+1-555-3909"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00103",
+    "full_name": "Customer 103",
+    "email": "customer103@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2480"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "47364"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00104",
+    "full_name": "Customer 104",
+    "email": "customer104@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4511"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "39012"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00105",
+    "full_name": "Customer 105",
+    "email": "customer105@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "99417"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00106",
+    "full_name": "Customer 106",
+    "email": "customer106@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4666"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00107",
+    "full_name": "Customer 107",
+    "email": "customer107@example.com",
+    "created_at": "05/22/2025",
+    "phones": [
+      "+1-555-4575"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00108",
+    "full_name": "Customer 108",
+    "email": "customer108@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7131"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00109",
+    "full_name": "Customer 109",
+    "email": "customer109@example.com",
+    "created_at": "03/07/2023",
+    "phones": [
+      "+1-555-6327"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00110",
+    "full_name": "Customer 110",
+    "email": "customer110@example.com",
+    "created_at": "2023-06-03",
+    "phones": [
+      "+1-555-7620"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00111",
+    "full_name": "Customer 111",
+    "email": "customer111@example.com",
+    "created_at": "05/24/2024",
+    "phones": [
+      "+1-555-7857"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00112",
+    "full_name": "Customer 112",
+    "email": "customer112@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9759"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00113",
+    "full_name": "Customer 113",
+    "email": "customer113@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3967"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "48506"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00114",
+    "full_name": "Customer 114",
+    "email": "customer114@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3999"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00115",
+    "full_name": "Customer 115",
+    "email": "customer115@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7889"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00116",
+    "full_name": "Customer 116",
+    "email": "customer116@example.com",
+    "created_at": "2024-04-19",
+    "phones": [
+      "+1-555-2166"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "71894"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00117",
+    "full_name": "Customer 117",
+    "email": "customer117@example.com",
+    "created_at": "11/02/2023",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "29762"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00118",
+    "full_name": "Customer 118",
+    "email": "customer118@example.com",
+    "created_at": "08/06/2024",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "33639"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00119",
+    "full_name": "Customer 119",
+    "email": "customer119@example.com",
+    "created_at": "07/01/2023",
+    "phones": [
+      "+1-555-1077"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00120",
+    "full_name": "Customer 120",
+    "email": "customer120@example.com",
+    "created_at": "2024-08-13",
+    "phones": [
+      "+1-555-2442"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00121",
+    "full_name": "Customer 121",
+    "email": "customer121@example.com",
+    "created_at": "05/03/2024",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "79963"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00122",
+    "full_name": "Customer 122",
+    "email": "customer122@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "98702"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00123",
+    "full_name": "Customer 123",
+    "email": "customer123@example.com",
+    "created_at": "06/17/2025",
+    "phones": [
+      "+1-555-2682"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00124",
+    "full_name": "Customer 124",
+    "email": "customer124@example.com",
+    "created_at": "02/16/2023",
+    "phones": [
+      "+1-555-8469"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00125",
+    "full_name": "Customer 125",
+    "email": "customer125@example.com",
+    "created_at": "05/16/2024",
+    "phones": [
+      "+1-555-3701"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "62873"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00126",
+    "full_name": "Customer 126",
+    "email": "customer126@example.com",
+    "created_at": "2025-01-14",
+    "phones": [
+      "+1-555-9267"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "32149"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00127",
+    "full_name": "Customer 127",
+    "email": "customer127@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9761"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "91675"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00128",
+    "full_name": "Customer 128",
+    "email": "customer128@example.com",
+    "created_at": "2024-10-31",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00129",
+    "full_name": "Customer 129",
+    "email": "customer129@example.com",
+    "created_at": "07/14/2024",
+    "phones": [
+      "+1-555-3508"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "36934"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00130",
+    "full_name": "Customer 130",
+    "email": "customer130@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3247"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "64896"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00131",
+    "full_name": "Customer 131",
+    "email": "customer131@example.com",
+    "created_at": "2023-04-27",
+    "phones": [
+      "+1-555-4272"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "44471"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00132",
+    "full_name": "Customer 132",
+    "email": "customer132@example.com",
+    "created_at": "2023-10-30",
+    "phones": [
+      "+1-555-4402"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00133",
+    "full_name": "Customer 133",
+    "email": "customer133@example.com",
+    "created_at": "2023-01-14",
+    "phones": [
+      "+1-555-9095"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "29548"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00134",
+    "full_name": "Customer 134",
+    "email": "customer134@example.com",
+    "created_at": "2023-09-20",
+    "phones": [
+      "+1-555-5850"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00135",
+    "full_name": "Customer 135",
+    "email": "customer135@example.com",
+    "created_at": "2025-04-12",
+    "phones": [
+      "+1-555-6901"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00136",
+    "full_name": "Customer 136",
+    "email": "customer136@example.com",
+    "created_at": "2023-04-08",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "28139"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00137",
+    "full_name": "Customer 137",
+    "email": "customer137@example.com",
+    "created_at": "09/28/2024",
+    "phones": [
+      "+1-555-2522"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00138",
+    "full_name": "Customer 138",
+    "email": "customer138@example.com",
+    "created_at": "02/14/2024",
+    "phones": [
+      "+1-555-7319"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00139",
+    "full_name": "Customer 139",
+    "email": "customer139@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "30892"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00140",
+    "full_name": "Customer 140",
+    "email": "customer140@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7221"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "57002"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00141",
+    "full_name": "Customer 141",
+    "email": "customer141@example.com",
+    "created_at": "04/26/2023",
+    "phones": [
+      "+1-555-2037"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00142",
+    "full_name": "Customer 142",
+    "email": "customer142@example.com",
+    "created_at": "06/13/2025",
+    "phones": [
+      "+1-555-2560"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "66734"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00143",
+    "full_name": "Customer 143",
+    "email": "customer143@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1894"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "11526"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00144",
+    "full_name": "Customer 144",
+    "email": "customer144@example.com",
+    "created_at": "2025-06-09",
+    "phones": [
+      "+1-555-6253"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00145",
+    "full_name": "Customer 145",
+    "email": "customer145@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7607"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "40801"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00146",
+    "full_name": "Customer 146",
+    "email": "customer146@example.com",
+    "created_at": "08/09/2024",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00147",
+    "full_name": "Customer 147",
+    "email": "customer147@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00148",
+    "full_name": "Customer 148",
+    "email": "customer148@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5990"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "76628"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00149",
+    "full_name": "Customer 149",
+    "email": "customer149@example.com",
+    "created_at": "2024-01-08",
+    "phones": [
+      "+1-555-8445"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00150",
+    "full_name": "Customer 150",
+    "email": "customer150@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6592"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00151",
+    "full_name": "Customer 151",
+    "email": "customer151@example.com",
+    "created_at": "06/18/2023",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "63636"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00152",
+    "full_name": "Customer 152",
+    "email": "customer152@example.com",
+    "created_at": "05/04/2023",
+    "phones": [
+      "+1-555-4122"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "54293"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00153",
+    "full_name": "Customer 153",
+    "email": "customer153@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8381"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "69950"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00154",
+    "full_name": "Customer 154",
+    "email": "customer154@example.com",
+    "created_at": "2024-06-27",
+    "phones": [
+      "+1-555-8091"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00155",
+    "full_name": "Customer 155",
+    "email": "customer155@example.com",
+    "created_at": "2025-01-18",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00156",
+    "full_name": "Customer 156",
+    "email": "customer156@example.com",
+    "created_at": "2024-09-15",
+    "phones": [
+      "+1-555-6617"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00157",
+    "full_name": "Customer 157",
+    "email": "customer157@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9393"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00158",
+    "full_name": "Customer 158",
+    "email": "customer158@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6657"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "98129"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00159",
+    "full_name": "Customer 159",
+    "email": "customer159@example.com",
+    "created_at": "04/29/2023",
+    "phones": [
+      "+1-555-7839"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00160",
+    "full_name": "Customer 160",
+    "email": "customer160@example.com",
+    "created_at": "2024-06-19",
+    "phones": [
+      "+1-555-1869"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "97851"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00161",
+    "full_name": "Customer 161",
+    "email": "customer161@example.com",
+    "created_at": "2025-02-07",
+    "phones": [
+      "+1-555-5105"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "29192"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00162",
+    "full_name": "Customer 162",
+    "email": "customer162@example.com",
+    "created_at": "2025-02-10",
+    "phones": [
+      "+1-555-8415"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "23432"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00163",
+    "full_name": "Customer 163",
+    "email": "customer163@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1769"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00164",
+    "full_name": "Customer 164",
+    "email": "customer164@example.com",
+    "created_at": "2024-07-19",
+    "phones": [
+      "+1-555-4327"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00165",
+    "full_name": "Customer 165",
+    "email": "customer165@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4218"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00166",
+    "full_name": "Customer 166",
+    "email": "customer166@example.com",
+    "created_at": "2024-11-30",
+    "phones": [
+      "+1-555-9418"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00167",
+    "full_name": "Customer 167",
+    "email": "customer167@example.com",
+    "created_at": "07/23/2024",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00168",
+    "full_name": "Customer 168",
+    "email": "customer168@example.com",
+    "created_at": "2024-04-22",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "52287"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00169",
+    "full_name": "Customer 169",
+    "email": "customer169@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6207"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "78864"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00170",
+    "full_name": "Customer 170",
+    "email": "customer170@example.com",
+    "created_at": "2025-03-16",
+    "phones": [
+      "+1-555-9798"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "62876"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00171",
+    "full_name": "Customer 171",
+    "email": "customer171@example.com",
+    "created_at": "11/10/2024",
+    "phones": [
+      "+1-555-5809"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00172",
+    "full_name": "Customer 172",
+    "email": "customer172@example.com",
+    "created_at": "12/21/2023",
+    "phones": [
+      "+1-555-4994"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00173",
+    "full_name": "Customer 173",
+    "email": "customer173@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1404"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00174",
+    "full_name": "Customer 174",
+    "email": "customer174@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "77357"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00175",
+    "full_name": "Customer 175",
+    "email": "customer175@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "18581"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00176",
+    "full_name": "Customer 176",
+    "email": "customer176@example.com",
+    "created_at": "2025-05-05",
+    "phones": [
+      "+1-555-8130"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94746"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00177",
+    "full_name": "Customer 177",
+    "email": "customer177@example.com",
+    "created_at": "01/04/2025",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "19600"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00178",
+    "full_name": "Customer 178",
+    "email": "customer178@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5237"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00179",
+    "full_name": "Customer 179",
+    "email": "customer179@example.com",
+    "created_at": "2024-03-19",
+    "phones": [
+      "+1-555-2938"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "80101"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00180",
+    "full_name": "Customer 180",
+    "email": "customer180@example.com",
+    "created_at": "2024-12-18",
+    "phones": [
+      "+1-555-9238"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00181",
+    "full_name": "Customer 181",
+    "email": "customer181@example.com",
+    "created_at": "02/22/2025",
+    "phones": [
+      "+1-555-1504"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "72126"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00182",
+    "full_name": "Customer 182",
+    "email": "customer182@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3360"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00183",
+    "full_name": "Customer 183",
+    "email": "customer183@example.com",
+    "created_at": "2023-05-07",
+    "phones": [
+      "+1-555-7456"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "80405"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00184",
+    "full_name": "Customer 184",
+    "email": "customer184@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7760"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "94663"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00185",
+    "full_name": "Customer 185",
+    "email": "customer185@example.com",
+    "created_at": "09/23/2024",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "33770"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00186",
+    "full_name": "Customer 186",
+    "email": "customer186@example.com",
+    "created_at": "2023-10-25",
+    "phones": [
+      "+1-555-4234"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00187",
+    "full_name": "Customer 187",
+    "email": "customer187@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5671"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "91201"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00188",
+    "full_name": "Customer 188",
+    "email": "customer188@example.com",
+    "created_at": "04/06/2024",
+    "phones": [
+      "+1-555-6008"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "86568"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00189",
+    "full_name": "Customer 189",
+    "email": "customer189@example.com",
+    "created_at": "2024-03-14",
+    "phones": [
+      "+1-555-4629"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00190",
+    "full_name": "Customer 190",
+    "email": "customer190@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8863"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00191",
+    "full_name": "Customer 191",
+    "email": "customer191@example.com",
+    "created_at": "2024-05-13",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "89511"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00192",
+    "full_name": "Customer 192",
+    "email": "customer192@example.com",
+    "created_at": "07/21/2023",
+    "phones": [
+      "+1-555-2252"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "19882"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00193",
+    "full_name": "Customer 193",
+    "email": "customer193@example.com",
+    "created_at": "2025-02-26",
+    "phones": [
+      "+1-555-5269"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00194",
+    "full_name": "Customer 194",
+    "email": "customer194@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5767"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00195",
+    "full_name": "Customer 195",
+    "email": "customer195@example.com",
+    "created_at": "2024-01-08",
+    "phones": [
+      "+1-555-3717"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "77388"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00196",
+    "full_name": "Customer 196",
+    "email": "customer196@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3395"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00197",
+    "full_name": "Customer 197",
+    "email": "customer197@example.com",
+    "created_at": "2025-02-18",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "58422"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00198",
+    "full_name": "Customer 198",
+    "email": "customer198@example.com",
+    "created_at": "03/21/2025",
+    "phones": [
+      "+1-555-8448"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "16086"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00199",
+    "full_name": "Customer 199",
+    "email": "customer199@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5314"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "85842"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00200",
+    "full_name": "Customer 200",
+    "email": "customer200@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2275"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00201",
+    "full_name": "Customer 201",
+    "email": "customer201@example.com",
+    "created_at": "02/20/2024",
+    "phones": [
+      "+1-555-6653"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00202",
+    "full_name": "Customer 202",
+    "email": "customer202@example.com",
+    "created_at": "2024-03-26",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00203",
+    "full_name": "Customer 203",
+    "email": "customer203@example.com",
+    "created_at": "06/11/2023",
+    "phones": [
+      "+1-555-2938"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "96652"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00204",
+    "full_name": "Customer 204",
+    "email": "customer204@example.com",
+    "created_at": "04/27/2023",
+    "phones": [
+      "+1-555-8848"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "37617"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00205",
+    "full_name": "Customer 205",
+    "email": "customer205@example.com",
+    "created_at": "2023-09-07",
+    "phones": [
+      "+1-555-3639"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "27658"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00206",
+    "full_name": "Customer 206",
+    "email": "customer206@example.com",
+    "created_at": "2023-06-20",
+    "phones": [
+      "+1-555-7642"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "88558"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00207",
+    "full_name": "Customer 207",
+    "email": "customer207@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8891"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "32356"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00208",
+    "full_name": "Customer 208",
+    "email": "customer208@example.com",
+    "created_at": "2025-03-24",
+    "phones": [
+      "+1-555-9369"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "44671"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00209",
+    "full_name": "Customer 209",
+    "email": "customer209@example.com",
+    "created_at": "2024-09-02",
+    "phones": [
+      "+1-555-7315"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "27329"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00210",
+    "full_name": "Customer 210",
+    "email": "customer210@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3450"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "89365"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00211",
+    "full_name": "Customer 211",
+    "email": "customer211@example.com",
+    "created_at": "2024-09-21",
+    "phones": [
+      "+1-555-9706"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "75972"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00212",
+    "full_name": "Customer 212",
+    "email": "customer212@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1019"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00213",
+    "full_name": "Customer 213",
+    "email": "customer213@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4759"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00214",
+    "full_name": "Customer 214",
+    "email": "customer214@example.com",
+    "created_at": "05/18/2023",
+    "phones": [
+      "+1-555-4809"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00215",
+    "full_name": "Customer 215",
+    "email": "customer215@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1116"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "85757"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00216",
+    "full_name": "Customer 216",
+    "email": "customer216@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7698"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "57483"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00217",
+    "full_name": "Customer 217",
+    "email": "customer217@example.com",
+    "created_at": "08/22/2024",
+    "phones": [
+      "+1-555-9783"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00218",
+    "full_name": "Customer 218",
+    "email": "customer218@example.com",
+    "created_at": "07/28/2023",
+    "phones": [
+      "+1-555-8904"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00219",
+    "full_name": "Customer 219",
+    "email": "customer219@example.com",
+    "created_at": "08/14/2024",
+    "phones": [
+      "+1-555-7522"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "28096"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00220",
+    "full_name": "Customer 220",
+    "email": "customer220@example.com",
+    "created_at": "2025-03-12",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00221",
+    "full_name": "Customer 221",
+    "email": "customer221@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "21939"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00222",
+    "full_name": "Customer 222",
+    "email": "customer222@example.com",
+    "created_at": "03/07/2023",
+    "phones": [
+      "+1-555-2311"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "89826"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00223",
+    "full_name": "Customer 223",
+    "email": "customer223@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1941"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00224",
+    "full_name": "Customer 224",
+    "email": "customer224@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9489"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "47487"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00225",
+    "full_name": "Customer 225",
+    "email": "customer225@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "41359"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00226",
+    "full_name": "Customer 226",
+    "email": "customer226@example.com",
+    "created_at": "03/09/2025",
+    "phones": [
+      "+1-555-7474"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "63143"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00227",
+    "full_name": "Customer 227",
+    "email": "customer227@example.com",
+    "created_at": "07/16/2024",
+    "phones": [
+      "+1-555-6703"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00228",
+    "full_name": "Customer 228",
+    "email": "customer228@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00229",
+    "full_name": "Customer 229",
+    "email": "customer229@example.com",
+    "created_at": "10/29/2023",
+    "phones": [
+      "+1-555-9409"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00230",
+    "full_name": "Customer 230",
+    "email": "customer230@example.com",
+    "created_at": "2024-07-30",
+    "phones": [
+      "+1-555-8517"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00231",
+    "full_name": "Customer 231",
+    "email": "customer231@example.com",
+    "created_at": "2023-04-30",
+    "phones": [
+      "+1-555-4610"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "98724"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00232",
+    "full_name": "Customer 232",
+    "email": "customer232@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "44517"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00233",
+    "full_name": "Customer 233",
+    "email": "customer233@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2245"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "82686"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00234",
+    "full_name": "Customer 234",
+    "email": "customer234@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4115"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "75404"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00235",
+    "full_name": "Customer 235",
+    "email": "customer235@example.com",
+    "created_at": "2025-06-12",
+    "phones": [
+      "+1-555-5091"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00236",
+    "full_name": "Customer 236",
+    "email": "customer236@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9071"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90455"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00237",
+    "full_name": "Customer 237",
+    "email": "customer237@example.com",
+    "created_at": "09/27/2024",
+    "phones": [
+      "+1-555-5501"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "74330"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00238",
+    "full_name": "Customer 238",
+    "email": "customer238@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00239",
+    "full_name": "Customer 239",
+    "email": "customer239@example.com",
+    "created_at": "12/22/2023",
+    "phones": [
+      "+1-555-3863"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "69925"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00240",
+    "full_name": "Customer 240",
+    "email": "customer240@example.com",
+    "created_at": "2024-12-06",
+    "phones": [
+      "+1-555-7216"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "86153"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00241",
+    "full_name": "Customer 241",
+    "email": "customer241@example.com",
+    "created_at": "06/01/2025",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "44452"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00242",
+    "full_name": "Customer 242",
+    "email": "customer242@example.com",
+    "created_at": "12/18/2023",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "65567"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00243",
+    "full_name": "Customer 243",
+    "email": "customer243@example.com",
+    "created_at": "05/24/2025",
+    "phones": [
+      "+1-555-3947"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "84895"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00244",
+    "full_name": "Customer 244",
+    "email": "customer244@example.com",
+    "created_at": "2025-01-08",
+    "phones": [
+      "+1-555-7240"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "35698"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00245",
+    "full_name": "Customer 245",
+    "email": "customer245@example.com",
+    "created_at": "2025-04-05",
+    "phones": [
+      "+1-555-3203"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00246",
+    "full_name": "Customer 246",
+    "email": "customer246@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "22972"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00247",
+    "full_name": "Customer 247",
+    "email": "customer247@example.com",
+    "created_at": "09/18/2023",
+    "phones": [
+      "+1-555-2577"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00248",
+    "full_name": "Customer 248",
+    "email": "customer248@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5222"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "55107"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00249",
+    "full_name": "Customer 249",
+    "email": "customer249@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4259"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "85609"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00250",
+    "full_name": "Customer 250",
+    "email": "customer250@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8322"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00251",
+    "full_name": "Customer 251",
+    "email": "customer251@example.com",
+    "created_at": "2024-10-08",
+    "phones": [
+      "+1-555-6527"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00252",
+    "full_name": "Customer 252",
+    "email": "customer252@example.com",
+    "created_at": "2023-06-15",
+    "phones": [
+      "+1-555-5773"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00253",
+    "full_name": "Customer 253",
+    "email": "customer253@example.com",
+    "created_at": "06/02/2025",
+    "phones": [
+      "+1-555-9535"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00254",
+    "full_name": "Customer 254",
+    "email": "customer254@example.com",
+    "created_at": "2025-05-24",
+    "phones": [
+      "+1-555-5122"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "20494"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00255",
+    "full_name": "Customer 255",
+    "email": "customer255@example.com",
+    "created_at": "2023-04-16",
+    "phones": [
+      "+1-555-8752"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "81884"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00256",
+    "full_name": "Customer 256",
+    "email": "customer256@example.com",
+    "created_at": "2024-06-20",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "91015"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00257",
+    "full_name": "Customer 257",
+    "email": "customer257@example.com",
+    "created_at": "2023-11-13",
+    "phones": [
+      "+1-555-8260"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "92114"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00258",
+    "full_name": "Customer 258",
+    "email": "customer258@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6328"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00259",
+    "full_name": "Customer 259",
+    "email": "customer259@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00260",
+    "full_name": "Customer 260",
+    "email": "customer260@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2467"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00261",
+    "full_name": "Customer 261",
+    "email": "customer261@example.com",
+    "created_at": "06/09/2023",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "78592"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00262",
+    "full_name": "Customer 262",
+    "email": "customer262@example.com",
+    "created_at": "2024-04-25",
+    "phones": [
+      "+1-555-9059"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00263",
+    "full_name": "Customer 263",
+    "email": "customer263@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1118"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00264",
+    "full_name": "Customer 264",
+    "email": "customer264@example.com",
+    "created_at": "03/23/2024",
+    "phones": [
+      "+1-555-7385"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "59592"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00265",
+    "full_name": "Customer 265",
+    "email": "customer265@example.com",
+    "created_at": "2024-03-08",
+    "phones": [
+      "+1-555-5454"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00266",
+    "full_name": "Customer 266",
+    "email": "customer266@example.com",
+    "created_at": "2025-05-23",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00267",
+    "full_name": "Customer 267",
+    "email": "customer267@example.com",
+    "created_at": "09/29/2024",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "12542"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00268",
+    "full_name": "Customer 268",
+    "email": "customer268@example.com",
+    "created_at": "04/15/2023",
+    "phones": [
+      "+1-555-8183"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "11075"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00269",
+    "full_name": "Customer 269",
+    "email": "customer269@example.com",
+    "created_at": "2023-01-16",
+    "phones": [
+      "+1-555-6104"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00270",
+    "full_name": "Customer 270",
+    "email": "customer270@example.com",
+    "created_at": "2023-12-05",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "61435"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00271",
+    "full_name": "Customer 271",
+    "email": "customer271@example.com",
+    "created_at": "05/11/2025",
+    "phones": [
+      "+1-555-1206"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "25985"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00272",
+    "full_name": "Customer 272",
+    "email": "customer272@example.com",
+    "created_at": "2023-09-11",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "22315"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00273",
+    "full_name": "Customer 273",
+    "email": "customer273@example.com",
+    "created_at": "11/16/2023",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "15529"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00274",
+    "full_name": "Customer 274",
+    "email": "customer274@example.com",
+    "created_at": "2024-10-15",
+    "phones": [
+      "+1-555-1853"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "97385"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00275",
+    "full_name": "Customer 275",
+    "email": "customer275@example.com",
+    "created_at": "03/20/2024",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "46188"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00276",
+    "full_name": "Customer 276",
+    "email": "customer276@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8786"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "88146"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00277",
+    "full_name": "Customer 277",
+    "email": "customer277@example.com",
+    "created_at": "06/11/2023",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00278",
+    "full_name": "Customer 278",
+    "email": "customer278@example.com",
+    "created_at": "2023-12-31",
+    "phones": [
+      "+1-555-2759"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00279",
+    "full_name": "Customer 279",
+    "email": "customer279@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8187"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "35292"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00280",
+    "full_name": "Customer 280",
+    "email": "customer280@example.com",
+    "created_at": "05/18/2023",
+    "phones": [
+      "+1-555-8951"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00281",
+    "full_name": "Customer 281",
+    "email": "customer281@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8674"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "46087"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00282",
+    "full_name": "Customer 282",
+    "email": "customer282@example.com",
+    "created_at": "10/30/2023",
+    "phones": [
+      "+1-555-8439"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00283",
+    "full_name": "Customer 283",
+    "email": "customer283@example.com",
+    "created_at": "05/27/2025",
+    "phones": [
+      "+1-555-4912"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "52034"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00284",
+    "full_name": "Customer 284",
+    "email": "customer284@example.com",
+    "created_at": "11/30/2024",
+    "phones": [
+      "+1-555-3525"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00285",
+    "full_name": "Customer 285",
+    "email": "customer285@example.com",
+    "created_at": "2024-10-18",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "96362"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00286",
+    "full_name": "Customer 286",
+    "email": "customer286@example.com",
+    "created_at": "2023-07-02",
+    "phones": [
+      "+1-555-8952"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "35115"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00287",
+    "full_name": "Customer 287",
+    "email": "customer287@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5193"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00288",
+    "full_name": "Customer 288",
+    "email": "customer288@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2310"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "71349"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00289",
+    "full_name": "Customer 289",
+    "email": "customer289@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00290",
+    "full_name": "Customer 290",
+    "email": "customer290@example.com",
+    "created_at": "2025-05-04",
+    "phones": [
+      "+1-555-9511"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "22729"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00291",
+    "full_name": "Customer 291",
+    "email": "customer291@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3931"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00292",
+    "full_name": "Customer 292",
+    "email": "customer292@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2705"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "31864"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00293",
+    "full_name": "Customer 293",
+    "email": "customer293@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8258"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00294",
+    "full_name": "Customer 294",
+    "email": "customer294@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6299"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "89745"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00295",
+    "full_name": "Customer 295",
+    "email": "customer295@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8412"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00296",
+    "full_name": "Customer 296",
+    "email": "customer296@example.com",
+    "created_at": "2023-10-19",
+    "phones": [
+      "+1-555-5945"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00297",
+    "full_name": "Customer 297",
+    "email": "customer297@example.com",
+    "created_at": "2025-05-26",
+    "phones": [
+      "+1-555-5521"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "82569"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00298",
+    "full_name": "Customer 298",
+    "email": "customer298@example.com",
+    "created_at": "2024-04-16",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "58114"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00299",
+    "full_name": "Customer 299",
+    "email": "customer299@example.com",
+    "created_at": "2025-04-10",
+    "phones": [
+      "+1-555-4562"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00300",
+    "full_name": "Customer 300",
+    "email": "customer300@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2562"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00301",
+    "full_name": "Customer 301",
+    "email": "customer301@example.com",
+    "created_at": "2023-03-22",
+    "phones": [
+      "+1-555-6478"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00302",
+    "full_name": "Customer 302",
+    "email": "customer302@example.com",
+    "created_at": "2025-06-09",
+    "phones": [
+      "+1-555-1187"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00303",
+    "full_name": "Customer 303",
+    "email": "customer303@example.com",
+    "created_at": "02/12/2023",
+    "phones": [
+      "+1-555-3450"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "52838"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00304",
+    "full_name": "Customer 304",
+    "email": "customer304@example.com",
+    "created_at": "01/19/2025",
+    "phones": [
+      "+1-555-9269"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "21807"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00305",
+    "full_name": "Customer 305",
+    "email": "customer305@example.com",
+    "created_at": "2025-03-16",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00306",
+    "full_name": "Customer 306",
+    "email": "customer306@example.com",
+    "created_at": "03/29/2023",
+    "phones": [
+      "+1-555-3136"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00307",
+    "full_name": "Customer 307",
+    "email": "customer307@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "90739"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00308",
+    "full_name": "Customer 308",
+    "email": "customer308@example.com",
+    "created_at": "03/06/2025",
+    "phones": [
+      "+1-555-2467"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00309",
+    "full_name": "Customer 309",
+    "email": "customer309@example.com",
+    "created_at": "07/15/2023",
+    "phones": [
+      "+1-555-1396"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "49953"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00310",
+    "full_name": "Customer 310",
+    "email": "customer310@example.com",
+    "created_at": "05/30/2023",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "40603"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00311",
+    "full_name": "Customer 311",
+    "email": "customer311@example.com",
+    "created_at": "2025-02-14",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "17148"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00312",
+    "full_name": "Customer 312",
+    "email": "customer312@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5999"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00313",
+    "full_name": "Customer 313",
+    "email": "customer313@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9952"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00314",
+    "full_name": "Customer 314",
+    "email": "customer314@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "86415"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00315",
+    "full_name": "Customer 315",
+    "email": "customer315@example.com",
+    "created_at": "2023-03-03",
+    "phones": [
+      "+1-555-5444"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00316",
+    "full_name": "Customer 316",
+    "email": "customer316@example.com",
+    "created_at": "11/07/2024",
+    "phones": [
+      "+1-555-6901"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "24141"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00317",
+    "full_name": "Customer 317",
+    "email": "customer317@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2631"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00318",
+    "full_name": "Customer 318",
+    "email": "customer318@example.com",
+    "created_at": "05/27/2024",
+    "phones": [
+      "+1-555-1352"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "15210"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00319",
+    "full_name": "Customer 319",
+    "email": "customer319@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00320",
+    "full_name": "Customer 320",
+    "email": "customer320@example.com",
+    "created_at": "05/28/2024",
+    "phones": [
+      "+1-555-5221"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "60747"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00321",
+    "full_name": "Customer 321",
+    "email": "customer321@example.com",
+    "created_at": "12/16/2023",
+    "phones": [
+      "+1-555-2438"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "60096"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00322",
+    "full_name": "Customer 322",
+    "email": "customer322@example.com",
+    "created_at": "06/06/2023",
+    "phones": [
+      "+1-555-6395"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "68873"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00323",
+    "full_name": "Customer 323",
+    "email": "customer323@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3262"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "50501"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00324",
+    "full_name": "Customer 324",
+    "email": "customer324@example.com",
+    "created_at": "2024-11-02",
+    "phones": [
+      "+1-555-9732"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "25517"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00325",
+    "full_name": "Customer 325",
+    "email": "customer325@example.com",
+    "created_at": "01/31/2023",
+    "phones": [
+      "+1-555-7783"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00326",
+    "full_name": "Customer 326",
+    "email": "customer326@example.com",
+    "created_at": "2023-06-05",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "34215"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00327",
+    "full_name": "Customer 327",
+    "email": "customer327@example.com",
+    "created_at": "2024-09-02",
+    "phones": [
+      "+1-555-6886"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00328",
+    "full_name": "Customer 328",
+    "email": "customer328@example.com",
+    "created_at": "10/27/2024",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00329",
+    "full_name": "Customer 329",
+    "email": "customer329@example.com",
+    "created_at": "2023-06-17",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00330",
+    "full_name": "Customer 330",
+    "email": "customer330@example.com",
+    "created_at": "2025-01-30",
+    "phones": [
+      "+1-555-2083"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00331",
+    "full_name": "Customer 331",
+    "email": "customer331@example.com",
+    "created_at": "2025-06-06",
+    "phones": [
+      "+1-555-1685"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00332",
+    "full_name": "Customer 332",
+    "email": "customer332@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9605"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "94068"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00333",
+    "full_name": "Customer 333",
+    "email": "customer333@example.com",
+    "created_at": "2024-04-12",
+    "phones": [
+      "+1-555-5025"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00334",
+    "full_name": "Customer 334",
+    "email": "customer334@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4110"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00335",
+    "full_name": "Customer 335",
+    "email": "customer335@example.com",
+    "created_at": "04/27/2025",
+    "phones": [
+      "+1-555-7921"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "48590"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00336",
+    "full_name": "Customer 336",
+    "email": "customer336@example.com",
+    "created_at": "10/23/2024",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "75622"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00337",
+    "full_name": "Customer 337",
+    "email": "customer337@example.com",
+    "created_at": "02/28/2024",
+    "phones": [
+      "+1-555-3930"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "69464"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00338",
+    "full_name": "Customer 338",
+    "email": "customer338@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3686"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "26193"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00339",
+    "full_name": "Customer 339",
+    "email": "customer339@example.com",
+    "created_at": "2024-10-11",
+    "phones": [
+      "+1-555-7292"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "77065"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00340",
+    "full_name": "Customer 340",
+    "email": "customer340@example.com",
+    "created_at": "2023-02-14",
+    "phones": [
+      "+1-555-3459"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "31249"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00341",
+    "full_name": "Customer 341",
+    "email": "customer341@example.com",
+    "created_at": "11/12/2023",
+    "phones": [
+      "+1-555-8311"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "47851"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00342",
+    "full_name": "Customer 342",
+    "email": "customer342@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1200"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00343",
+    "full_name": "Customer 343",
+    "email": "customer343@example.com",
+    "created_at": "2024-09-14",
+    "phones": [
+      "+1-555-8794"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00344",
+    "full_name": "Customer 344",
+    "email": "customer344@example.com",
+    "created_at": "2024-09-07",
+    "phones": [
+      "+1-555-9967"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "46452"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00345",
+    "full_name": "Customer 345",
+    "email": "customer345@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3381"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00346",
+    "full_name": "Customer 346",
+    "email": "customer346@example.com",
+    "created_at": "04/22/2023",
+    "phones": [
+      "+1-555-3643"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00347",
+    "full_name": "Customer 347",
+    "email": "customer347@example.com",
+    "created_at": "08/15/2024",
+    "phones": [
+      "+1-555-2525"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00348",
+    "full_name": "Customer 348",
+    "email": "customer348@example.com",
+    "created_at": "03/11/2023",
+    "phones": [
+      "+1-555-2063"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00349",
+    "full_name": "Customer 349",
+    "email": "customer349@example.com",
+    "created_at": "05/30/2025",
+    "phones": [
+      "+1-555-7779"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "78766"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00350",
+    "full_name": "Customer 350",
+    "email": "customer350@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9666"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00351",
+    "full_name": "Customer 351",
+    "email": "customer351@example.com",
+    "created_at": "05/18/2025",
+    "phones": [
+      "+1-555-6797"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00352",
+    "full_name": "Customer 352",
+    "email": "customer352@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5759"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "35369"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00353",
+    "full_name": "Customer 353",
+    "email": "customer353@example.com",
+    "created_at": "2024-04-21",
+    "phones": [
+      "+1-555-4396"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00354",
+    "full_name": "Customer 354",
+    "email": "customer354@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4478"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "11480"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00355",
+    "full_name": "Customer 355",
+    "email": "customer355@example.com",
+    "created_at": "03/11/2023",
+    "phones": [
+      "+1-555-6307"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "10803"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00356",
+    "full_name": "Customer 356",
+    "email": "customer356@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1477"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "33020"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00357",
+    "full_name": "Customer 357",
+    "email": "customer357@example.com",
+    "created_at": "05/05/2024",
+    "phones": [
+      "+1-555-3224"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "73110"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00358",
+    "full_name": "Customer 358",
+    "email": "customer358@example.com",
+    "created_at": "03/13/2025",
+    "phones": [
+      "+1-555-1917"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00359",
+    "full_name": "Customer 359",
+    "email": "customer359@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6793"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "18678"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00360",
+    "full_name": "Customer 360",
+    "email": "customer360@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3719"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00361",
+    "full_name": "Customer 361",
+    "email": "customer361@example.com",
+    "created_at": "03/12/2025",
+    "phones": [
+      "+1-555-6152"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00362",
+    "full_name": "Customer 362",
+    "email": "customer362@example.com",
+    "created_at": "2024-05-23",
+    "phones": [
+      "+1-555-5958"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00363",
+    "full_name": "Customer 363",
+    "email": "customer363@example.com",
+    "created_at": "2024-01-19",
+    "phones": [
+      "+1-555-2517"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "68166"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00364",
+    "full_name": "Customer 364",
+    "email": "customer364@example.com",
+    "created_at": "12/15/2023",
+    "phones": [
+      "+1-555-9579"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00365",
+    "full_name": "Customer 365",
+    "email": "customer365@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4361"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00366",
+    "full_name": "Customer 366",
+    "email": "customer366@example.com",
+    "created_at": "2023-01-05",
+    "phones": [
+      "+1-555-2426"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00367",
+    "full_name": "Customer 367",
+    "email": "customer367@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1368"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00368",
+    "full_name": "Customer 368",
+    "email": "customer368@example.com",
+    "created_at": "07/17/2023",
+    "phones": [
+      "+1-555-6228"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "67817"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00369",
+    "full_name": "Customer 369",
+    "email": "customer369@example.com",
+    "created_at": "2023-06-11",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "91650"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00370",
+    "full_name": "Customer 370",
+    "email": "customer370@example.com",
+    "created_at": "11/23/2023",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "47128"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00371",
+    "full_name": "Customer 371",
+    "email": "customer371@example.com",
+    "created_at": "09/19/2024",
+    "phones": [
+      "+1-555-1831"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "27049"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00372",
+    "full_name": "Customer 372",
+    "email": "customer372@example.com",
+    "created_at": "2023-04-19",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "61369"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00373",
+    "full_name": "Customer 373",
+    "email": "customer373@example.com",
+    "created_at": "2023-11-16",
+    "phones": [
+      "+1-555-9740"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00374",
+    "full_name": "Customer 374",
+    "email": "customer374@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8464"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00375",
+    "full_name": "Customer 375",
+    "email": "customer375@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6954"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "61390"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00376",
+    "full_name": "Customer 376",
+    "email": "customer376@example.com",
+    "created_at": "2024-04-09",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00377",
+    "full_name": "Customer 377",
+    "email": "customer377@example.com",
+    "created_at": "06/24/2023",
+    "phones": [
+      "+1-555-3087"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "76577"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00378",
+    "full_name": "Customer 378",
+    "email": "customer378@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00379",
+    "full_name": "Customer 379",
+    "email": "customer379@example.com",
+    "created_at": "2023-09-02",
+    "phones": [
+      "+1-555-8903"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "60307"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00380",
+    "full_name": "Customer 380",
+    "email": "customer380@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8132"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00381",
+    "full_name": "Customer 381",
+    "email": "customer381@example.com",
+    "created_at": "2024-11-09",
+    "phones": [
+      "+1-555-8972"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00382",
+    "full_name": "Customer 382",
+    "email": "customer382@example.com",
+    "created_at": "2025-04-21",
+    "phones": [
+      "+1-555-7648"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "19123"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00383",
+    "full_name": "Customer 383",
+    "email": "customer383@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "38522"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00384",
+    "full_name": "Customer 384",
+    "email": "customer384@example.com",
+    "created_at": "06/02/2023",
+    "phones": [
+      "+1-555-7389"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00385",
+    "full_name": "Customer 385",
+    "email": "customer385@example.com",
+    "created_at": "06/17/2025",
+    "phones": [
+      "+1-555-5989"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00386",
+    "full_name": "Customer 386",
+    "email": "customer386@example.com",
+    "created_at": "06/06/2024",
+    "phones": [
+      "+1-555-5819"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00387",
+    "full_name": "Customer 387",
+    "email": "customer387@example.com",
+    "created_at": "07/27/2024",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "46989"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00388",
+    "full_name": "Customer 388",
+    "email": "customer388@example.com",
+    "created_at": "08/27/2024",
+    "phones": [
+      "+1-555-7271"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00389",
+    "full_name": "Customer 389",
+    "email": "customer389@example.com",
+    "created_at": "06/27/2023",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00390",
+    "full_name": "Customer 390",
+    "email": "customer390@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "11520"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00391",
+    "full_name": "Customer 391",
+    "email": "customer391@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3224"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "21097"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00392",
+    "full_name": "Customer 392",
+    "email": "customer392@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3945"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00393",
+    "full_name": "Customer 393",
+    "email": "customer393@example.com",
+    "created_at": "2023-12-30",
+    "phones": [
+      "+1-555-1121"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00394",
+    "full_name": "Customer 394",
+    "email": "customer394@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-1620"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00395",
+    "full_name": "Customer 395",
+    "email": "customer395@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00396",
+    "full_name": "Customer 396",
+    "email": "customer396@example.com",
+    "created_at": "2024-06-19",
+    "phones": [
+      "+1-555-2279"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00397",
+    "full_name": "Customer 397",
+    "email": "customer397@example.com",
+    "created_at": "2024-07-01",
+    "phones": [
+      "+1-555-9399"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00398",
+    "full_name": "Customer 398",
+    "email": "customer398@example.com",
+    "created_at": "10/29/2023",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00399",
+    "full_name": "Customer 399",
+    "email": "customer399@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00400",
+    "full_name": "Customer 400",
+    "email": "customer400@example.com",
+    "created_at": "2024-05-11",
+    "phones": [
+      "+1-555-5552"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "43036"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00401",
+    "full_name": "Customer 401",
+    "email": "customer401@example.com",
+    "created_at": "2025-05-28",
+    "phones": [
+      "+1-555-3860"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "87564"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00402",
+    "full_name": "Customer 402",
+    "email": "customer402@example.com",
+    "created_at": "06/29/2023",
+    "phones": [
+      "+1-555-4869"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "73559"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00403",
+    "full_name": "Customer 403",
+    "email": "customer403@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3525"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00404",
+    "full_name": "Customer 404",
+    "email": "customer404@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4454"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00405",
+    "full_name": "Customer 405",
+    "email": "customer405@example.com",
+    "created_at": "2025-02-12",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00406",
+    "full_name": "Customer 406",
+    "email": "customer406@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7390"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00407",
+    "full_name": "Customer 407",
+    "email": "customer407@example.com",
+    "created_at": "10/23/2023",
+    "phones": [
+      "+1-555-6172"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "79501"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00408",
+    "full_name": "Customer 408",
+    "email": "customer408@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5466"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00409",
+    "full_name": "Customer 409",
+    "email": "customer409@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4961"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "98065"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00410",
+    "full_name": "Customer 410",
+    "email": "customer410@example.com",
+    "created_at": "2023-11-17",
+    "phones": [
+      "+1-555-2113"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00411",
+    "full_name": "Customer 411",
+    "email": "customer411@example.com",
+    "created_at": "04/01/2024",
+    "phones": [
+      "+1-555-5641"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "43016"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00412",
+    "full_name": "Customer 412",
+    "email": "customer412@example.com",
+    "created_at": "2024-09-26",
+    "phones": [
+      "+1-555-4552"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "88562"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00413",
+    "full_name": "Customer 413",
+    "email": "customer413@example.com",
+    "created_at": "2025-05-26",
+    "phones": [
+      "+1-555-4027"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "24528"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00414",
+    "full_name": "Customer 414",
+    "email": "customer414@example.com",
+    "created_at": "2024-04-23",
+    "phones": [
+      "+1-555-5528"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00415",
+    "full_name": "Customer 415",
+    "email": "customer415@example.com",
+    "created_at": "03/17/2023",
+    "phones": [
+      "+1-555-7271"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00416",
+    "full_name": "Customer 416",
+    "email": "customer416@example.com",
+    "created_at": "2025-04-12",
+    "phones": [
+      "+1-555-9056"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00417",
+    "full_name": "Customer 417",
+    "email": "customer417@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4578"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "90473"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00418",
+    "full_name": "Customer 418",
+    "email": "customer418@example.com",
+    "created_at": "2023-04-16",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00419",
+    "full_name": "Customer 419",
+    "email": "customer419@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00420",
+    "full_name": "Customer 420",
+    "email": "customer420@example.com",
+    "created_at": "12/04/2023",
+    "phones": [
+      "+1-555-9444"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00421",
+    "full_name": "Customer 421",
+    "email": "customer421@example.com",
+    "created_at": "2025-05-14",
+    "phones": [
+      "+1-555-1054"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00422",
+    "full_name": "Customer 422",
+    "email": "customer422@example.com",
+    "created_at": "11/29/2024",
+    "phones": [
+      "+1-555-2485"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00423",
+    "full_name": "Customer 423",
+    "email": "customer423@example.com",
+    "created_at": "02/23/2025",
+    "phones": [
+      "+1-555-3893"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "82676"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00424",
+    "full_name": "Customer 424",
+    "email": "customer424@example.com",
+    "created_at": "12/13/2024",
+    "phones": [
+      "+1-555-6886"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "73766"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00425",
+    "full_name": "Customer 425",
+    "email": "customer425@example.com",
+    "created_at": "2023-05-24",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "87718"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00426",
+    "full_name": "Customer 426",
+    "email": "customer426@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9186"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00427",
+    "full_name": "Customer 427",
+    "email": "customer427@example.com",
+    "created_at": "02/27/2023",
+    "phones": [
+      "+1-555-1701"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "63150"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00428",
+    "full_name": "Customer 428",
+    "email": "customer428@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "85936"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00429",
+    "full_name": "Customer 429",
+    "email": "customer429@example.com",
+    "created_at": "05/25/2023",
+    "phones": [
+      "+1-555-8720"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "91051"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00430",
+    "full_name": "Customer 430",
+    "email": "customer430@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "50283"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00431",
+    "full_name": "Customer 431",
+    "email": "customer431@example.com",
+    "created_at": "2025-05-05",
+    "phones": [
+      "+1-555-2742"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00432",
+    "full_name": "Customer 432",
+    "email": "customer432@example.com",
+    "created_at": "07/27/2023",
+    "phones": [
+      "+1-555-7586"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "52498"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00433",
+    "full_name": "Customer 433",
+    "email": "customer433@example.com",
+    "created_at": "2025-05-06",
+    "phones": [
+      "+1-555-3841"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "53975"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00434",
+    "full_name": "Customer 434",
+    "email": "customer434@example.com",
+    "created_at": "02/14/2025",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "58487"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00435",
+    "full_name": "Customer 435",
+    "email": "customer435@example.com",
+    "created_at": "2024-08-18",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00436",
+    "full_name": "Customer 436",
+    "email": "customer436@example.com",
+    "created_at": "2025-06-19",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "33516"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00437",
+    "full_name": "Customer 437",
+    "email": "customer437@example.com",
+    "created_at": "04/06/2025",
+    "phones": [
+      "+1-555-4377"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00438",
+    "full_name": "Customer 438",
+    "email": "customer438@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3949"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "75521"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00439",
+    "full_name": "Customer 439",
+    "email": "customer439@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2925"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "79494"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00440",
+    "full_name": "Customer 440",
+    "email": "customer440@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5528"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "16955"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00441",
+    "full_name": "Customer 441",
+    "email": "customer441@example.com",
+    "created_at": "05/14/2025",
+    "phones": [
+      "+1-555-3617"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "97836"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00442",
+    "full_name": "Customer 442",
+    "email": "customer442@example.com",
+    "created_at": "08/03/2023",
+    "phones": [
+      "+1-555-8424"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "15677"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00443",
+    "full_name": "Customer 443",
+    "email": "customer443@example.com",
+    "created_at": "2023-06-11",
+    "phones": [
+      "+1-555-2901"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "19287"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00444",
+    "full_name": "Customer 444",
+    "email": "customer444@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6336"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "40154"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00445",
+    "full_name": "Customer 445",
+    "email": "customer445@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4276"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "59221"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00446",
+    "full_name": "Customer 446",
+    "email": "customer446@example.com",
+    "created_at": "2024-08-22",
+    "phones": [
+      "+1-555-3374"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00447",
+    "full_name": "Customer 447",
+    "email": "customer447@example.com",
+    "created_at": "05/20/2023",
+    "phones": [
+      "+1-555-6875"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "45349"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00448",
+    "full_name": "Customer 448",
+    "email": "customer448@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "27891"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00449",
+    "full_name": "Customer 449",
+    "email": "customer449@example.com",
+    "created_at": "06/25/2023",
+    "phones": [
+      "+1-555-5835"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "89119"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00450",
+    "full_name": "Customer 450",
+    "email": "customer450@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4546"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00451",
+    "full_name": "Customer 451",
+    "email": "customer451@example.com",
+    "created_at": "01/17/2025",
+    "phones": [
+      "+1-555-5041"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00452",
+    "full_name": "Customer 452",
+    "email": "customer452@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7844"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "15796"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00453",
+    "full_name": "Customer 453",
+    "email": "customer453@example.com",
+    "created_at": "06/27/2024",
+    "phones": [
+      "+1-555-2605"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00454",
+    "full_name": "Customer 454",
+    "email": "customer454@example.com",
+    "created_at": "2024-07-25",
+    "phones": [
+      "+1-555-7662"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "38574"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00455",
+    "full_name": "Customer 455",
+    "email": "customer455@example.com",
+    "created_at": "2023-09-02",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00456",
+    "full_name": "Customer 456",
+    "email": "customer456@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8452"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "70786"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00457",
+    "full_name": "Customer 457",
+    "email": "customer457@example.com",
+    "created_at": "06/11/2025",
+    "phones": [
+      "+1-555-1022"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "92222"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00458",
+    "full_name": "Customer 458",
+    "email": "customer458@example.com",
+    "created_at": "02/03/2023",
+    "phones": [
+      "+1-555-5420"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "90281"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00459",
+    "full_name": "Customer 459",
+    "email": "customer459@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6963"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "16758"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00460",
+    "full_name": "Customer 460",
+    "email": "customer460@example.com",
+    "created_at": "2024-04-21",
+    "phones": [
+      "+1-555-3871"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "94957"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00461",
+    "full_name": "Customer 461",
+    "email": "customer461@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "72717"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00462",
+    "full_name": "Customer 462",
+    "email": "customer462@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5540"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "17138"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00463",
+    "full_name": "Customer 463",
+    "email": "customer463@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3010"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00464",
+    "full_name": "Customer 464",
+    "email": "customer464@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2075"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00465",
+    "full_name": "Customer 465",
+    "email": "customer465@example.com",
+    "created_at": "07/03/2023",
+    "phones": [
+      "+1-555-2260"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "24334"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00466",
+    "full_name": "Customer 466",
+    "email": "customer466@example.com",
+    "created_at": "06/01/2023",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "36772"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00467",
+    "full_name": "Customer 467",
+    "email": "customer467@example.com",
+    "created_at": "2024-11-29",
+    "phones": [
+      "+1-555-7883"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "68177"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00468",
+    "full_name": "Customer 468",
+    "email": "customer468@example.com",
+    "created_at": "2023-03-06",
+    "phones": [
+      "+1-555-9513"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00469",
+    "full_name": "Customer 469",
+    "email": "customer469@example.com",
+    "created_at": "10/23/2024",
+    "phones": [
+      "+1-555-9686"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00470",
+    "full_name": "Customer 470",
+    "email": "customer470@example.com",
+    "created_at": "05/16/2023",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "44079"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00471",
+    "full_name": "Customer 471",
+    "email": "customer471@example.com",
+    "created_at": "2023-10-23",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00472",
+    "full_name": "Customer 472",
+    "email": "customer472@example.com",
+    "created_at": "07/02/2024",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "32984"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00473",
+    "full_name": "Customer 473",
+    "email": "customer473@example.com",
+    "created_at": "02/12/2023",
+    "phones": [
+      "+1-555-8223"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00474",
+    "full_name": "Customer 474",
+    "email": "customer474@example.com",
+    "created_at": "2024-07-29",
+    "phones": [
+      "+1-555-6633"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00475",
+    "full_name": "Customer 475",
+    "email": "customer475@example.com",
+    "created_at": "2024-06-30",
+    "phones": [
+      "+1-555-7628"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "75459"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00476",
+    "full_name": "Customer 476",
+    "email": "customer476@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9313"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00477",
+    "full_name": "Customer 477",
+    "email": "customer477@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00478",
+    "full_name": "Customer 478",
+    "email": "customer478@example.com",
+    "created_at": "2025-01-19",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "82215"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00479",
+    "full_name": "Customer 479",
+    "email": "customer479@example.com",
+    "created_at": "2024-02-16",
+    "phones": [
+      "+1-555-2515"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "52777"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00480",
+    "full_name": "Customer 480",
+    "email": "customer480@example.com",
+    "created_at": "02/24/2025",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00481",
+    "full_name": "Customer 481",
+    "email": "customer481@example.com",
+    "created_at": "05/17/2024",
+    "phones": [
+      "+1-555-9381"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00482",
+    "full_name": "Customer 482",
+    "email": "customer482@example.com",
+    "created_at": "05/24/2025",
+    "phones": [
+      "+1-555-7108"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00483",
+    "full_name": "Customer 483",
+    "email": "customer483@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00484",
+    "full_name": "Customer 484",
+    "email": "customer484@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7944"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "64289"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00485",
+    "full_name": "Customer 485",
+    "email": "customer485@example.com",
+    "created_at": "11/07/2023",
+    "phones": [
+      "+1-555-9606"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "53963"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00486",
+    "full_name": "Customer 486",
+    "email": "customer486@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7791"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00487",
+    "full_name": "Customer 487",
+    "email": "customer487@example.com",
+    "created_at": "05/02/2025",
+    "phones": [
+      "+1-555-9037"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00488",
+    "full_name": "Customer 488",
+    "email": "customer488@example.com",
+    "created_at": "01/27/2025",
+    "phones": [
+      "+1-555-1040"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00489",
+    "full_name": "Customer 489",
+    "email": "customer489@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7834"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00490",
+    "full_name": "Customer 490",
+    "email": "customer490@example.com",
+    "created_at": "02/22/2025",
+    "phones": [
+      "+1-555-2093"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00491",
+    "full_name": "Customer 491",
+    "email": "customer491@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2959"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "58916"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00492",
+    "full_name": "Customer 492",
+    "email": "customer492@example.com",
+    "created_at": "2024-08-18",
+    "phones": [
+      "+1-555-3219"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "56843"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00493",
+    "full_name": "Customer 493",
+    "email": "customer493@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6832"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00494",
+    "full_name": "Customer 494",
+    "email": "customer494@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "22387"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00495",
+    "full_name": "Customer 495",
+    "email": "customer495@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5447"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00496",
+    "full_name": "Customer 496",
+    "email": "customer496@example.com",
+    "created_at": "2025-04-23",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00497",
+    "full_name": "Customer 497",
+    "email": "customer497@example.com",
+    "created_at": "2023-12-15",
+    "phones": [
+      "+1-555-9247"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "38981"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00498",
+    "full_name": "Customer 498",
+    "email": "customer498@example.com",
+    "created_at": "2024-04-16",
+    "phones": [
+      "+1-555-1284"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00499",
+    "full_name": "Customer 499",
+    "email": "customer499@example.com",
+    "created_at": "04/16/2025",
+    "phones": [
+      "+1-555-9570"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "54832"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00500",
+    "full_name": "Customer 500",
+    "email": "customer500@example.com",
+    "created_at": "2025-02-01",
+    "phones": [
+      "+1-555-3332"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00501",
+    "full_name": "Customer 501",
+    "email": "customer501@example.com",
+    "created_at": "03/22/2023",
+    "phones": [
+      "+1-555-2830"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "20188"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00502",
+    "full_name": "Customer 502",
+    "email": "customer502@example.com",
+    "created_at": "2023-02-13",
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "96479"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00503",
+    "full_name": "Customer 503",
+    "email": "customer503@example.com",
+    "created_at": "2023-09-17",
+    "phones": [
+      "+1-555-1168"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "22648"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00504",
+    "full_name": "Customer 504",
+    "email": "customer504@example.com",
+    "created_at": "11/17/2024",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00505",
+    "full_name": "Customer 505",
+    "email": "customer505@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4962"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "76179"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00506",
+    "full_name": "Customer 506",
+    "email": "customer506@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "46943"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00507",
+    "full_name": "Customer 507",
+    "email": "customer507@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4033"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "67627"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00508",
+    "full_name": "Customer 508",
+    "email": "customer508@example.com",
+    "created_at": "2024-01-24",
+    "phones": [
+      "+1-555-7677"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00509",
+    "full_name": "Customer 509",
+    "email": "customer509@example.com",
+    "created_at": "2023-04-23",
+    "phones": [
+      "+1-555-6918"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "47784"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00510",
+    "full_name": "Customer 510",
+    "email": "customer510@example.com",
+    "created_at": "04/29/2023",
+    "phones": [
+      "+1-555-6111"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "68190"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00511",
+    "full_name": "Customer 511",
+    "email": "customer511@example.com",
+    "created_at": "2025-05-25",
+    "phones": [
+      "+1-555-8793"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00512",
+    "full_name": "Customer 512",
+    "email": "customer512@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "67417"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00513",
+    "full_name": "Customer 513",
+    "email": "customer513@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2666"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "32114"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00514",
+    "full_name": "Customer 514",
+    "email": "customer514@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7623"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "26090"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00515",
+    "full_name": "Customer 515",
+    "email": "customer515@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5472"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00516",
+    "full_name": "Customer 516",
+    "email": "customer516@example.com",
+    "created_at": "09/09/2024",
+    "phones": [
+      "+1-555-9379"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "46554"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00517",
+    "full_name": "Customer 517",
+    "email": "customer517@example.com",
+    "created_at": "09/14/2023",
+    "phones": [
+      "+1-555-3205"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "13895"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00518",
+    "full_name": "Customer 518",
+    "email": "customer518@example.com",
+    "created_at": "2024-05-25",
+    "phones": [
+      "+1-555-7269"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00519",
+    "full_name": "Customer 519",
+    "email": "customer519@example.com",
+    "created_at": "2024-09-28",
+    "phones": [
+      "+1-555-9518"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00520",
+    "full_name": "Customer 520",
+    "email": "customer520@example.com",
+    "created_at": "05/24/2024",
+    "phones": [
+      "+1-555-9887"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "55038"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00521",
+    "full_name": "Customer 521",
+    "email": "customer521@example.com",
+    "created_at": "01/28/2024",
+    "phones": [
+      "+1-555-7165"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00522",
+    "full_name": "Customer 522",
+    "email": "customer522@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5965"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00523",
+    "full_name": "Customer 523",
+    "email": "customer523@example.com",
+    "created_at": "01/02/2025",
+    "phones": [
+      "+1-555-2792"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00524",
+    "full_name": "Customer 524",
+    "email": "customer524@example.com",
+    "created_at": "2024-07-29",
+    "phones": [
+      "+1-555-7412"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00525",
+    "full_name": "Customer 525",
+    "email": "customer525@example.com",
+    "created_at": "10/19/2023",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "87393"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00526",
+    "full_name": "Customer 526",
+    "email": "customer526@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6591"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "59882"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00527",
+    "full_name": "Customer 527",
+    "email": "customer527@example.com",
+    "created_at": "02/26/2024",
+    "phones": null,
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "42011"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00528",
+    "full_name": "Customer 528",
+    "email": "customer528@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "49965"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00529",
+    "full_name": "Customer 529",
+    "email": "customer529@example.com",
+    "created_at": "07/05/2024",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00530",
+    "full_name": "Customer 530",
+    "email": "customer530@example.com",
+    "created_at": "12/13/2024",
+    "phones": [
+      "+1-555-6185"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00531",
+    "full_name": "Customer 531",
+    "email": "customer531@example.com",
+    "created_at": "2025-04-07",
+    "phones": [
+      "+1-555-4373"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00532",
+    "full_name": "Customer 532",
+    "email": "customer532@example.com",
+    "created_at": "11/03/2023",
+    "phones": [
+      "+1-555-4305"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "75136"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00533",
+    "full_name": "Customer 533",
+    "email": "customer533@example.com",
+    "created_at": "02/18/2023",
+    "phones": [
+      "+1-555-7586"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "39607"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00534",
+    "full_name": "Customer 534",
+    "email": "customer534@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8786"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "65981"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00535",
+    "full_name": "Customer 535",
+    "email": "customer535@example.com",
+    "created_at": "04/23/2025",
+    "phones": [
+      "+1-555-5913"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00536",
+    "full_name": "Customer 536",
+    "email": "customer536@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-9971"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "33671"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00537",
+    "full_name": "Customer 537",
+    "email": "customer537@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5389"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00538",
+    "full_name": "Customer 538",
+    "email": "customer538@example.com",
+    "created_at": "2024-01-09",
+    "phones": [
+      "+1-555-5919"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00539",
+    "full_name": "Customer 539",
+    "email": "customer539@example.com",
+    "created_at": "07/28/2023",
+    "phones": [
+      "+1-555-5702"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "94678"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00540",
+    "full_name": "Customer 540",
+    "email": "customer540@example.com",
+    "created_at": "2024-02-20",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "13631"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00541",
+    "full_name": "Customer 541",
+    "email": "customer541@example.com",
+    "created_at": "07/27/2024",
+    "phones": [
+      "+1-555-1606"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "36475"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00542",
+    "full_name": "Customer 542",
+    "email": "customer542@example.com",
+    "created_at": "09/22/2023",
+    "phones": [
+      "+1-555-3883"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "94448"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00543",
+    "full_name": "Customer 543",
+    "email": "customer543@example.com",
+    "created_at": "2023-02-26",
+    "phones": [
+      "+1-555-5882"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00544",
+    "full_name": "Customer 544",
+    "email": "customer544@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4867"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "24671"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00545",
+    "full_name": "Customer 545",
+    "email": "customer545@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00546",
+    "full_name": "Customer 546",
+    "email": "customer546@example.com",
+    "created_at": "2024-03-09",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00547",
+    "full_name": "Customer 547",
+    "email": "customer547@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00548",
+    "full_name": "Customer 548",
+    "email": "customer548@example.com",
+    "created_at": "03/09/2024",
+    "phones": [
+      "+1-555-5550"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00549",
+    "full_name": "Customer 549",
+    "email": "customer549@example.com",
+    "created_at": "2025-04-21",
+    "phones": [
+      "+1-555-1570"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "96798"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00550",
+    "full_name": "Customer 550",
+    "email": "customer550@example.com",
+    "created_at": "01/29/2024",
+    "phones": [
+      "+1-555-6945"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "99816"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00551",
+    "full_name": "Customer 551",
+    "email": "customer551@example.com",
+    "created_at": "01/09/2023",
+    "phones": [
+      "+1-555-5186"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "49438"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00552",
+    "full_name": "Customer 552",
+    "email": "customer552@example.com",
+    "created_at": "2023-08-04",
+    "phones": [
+      "+1-555-6196"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00553",
+    "full_name": "Customer 553",
+    "email": "customer553@example.com",
+    "created_at": "03/24/2023",
+    "phones": [
+      "+1-555-7765"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00554",
+    "full_name": "Customer 554",
+    "email": "customer554@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00555",
+    "full_name": "Customer 555",
+    "email": "customer555@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8264"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "94030"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00556",
+    "full_name": "Customer 556",
+    "email": "customer556@example.com",
+    "created_at": "10/05/2024",
+    "phones": [
+      "+1-555-2347"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "24526"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00557",
+    "full_name": "Customer 557",
+    "email": "customer557@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6233"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00558",
+    "full_name": "Customer 558",
+    "email": "customer558@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5616"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "36039"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00559",
+    "full_name": "Customer 559",
+    "email": "customer559@example.com",
+    "created_at": "02/07/2024",
+    "phones": [
+      "+1-555-4677"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "12717"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00560",
+    "full_name": "Customer 560",
+    "email": "customer560@example.com",
+    "created_at": "07/23/2023",
+    "phones": [
+      "+1-555-3764"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00561",
+    "full_name": "Customer 561",
+    "email": "customer561@example.com",
+    "created_at": "04/02/2023",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "84349"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00562",
+    "full_name": "Customer 562",
+    "email": "customer562@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4677"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "36626"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00563",
+    "full_name": "Customer 563",
+    "email": "customer563@example.com",
+    "created_at": "05/21/2024",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "37080"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00564",
+    "full_name": "Customer 564",
+    "email": "customer564@example.com",
+    "created_at": "07/04/2023",
+    "phones": [
+      "+1-555-1471"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00565",
+    "full_name": "Customer 565",
+    "email": "customer565@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8506"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "21237"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00566",
+    "full_name": "Customer 566",
+    "email": "customer566@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-4476"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00567",
+    "full_name": "Customer 567",
+    "email": "customer567@example.com",
+    "created_at": "2023-04-08",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00568",
+    "full_name": "Customer 568",
+    "email": "customer568@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5956"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00569",
+    "full_name": "Customer 569",
+    "email": "customer569@example.com",
+    "created_at": "07/03/2023",
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00570",
+    "full_name": "Customer 570",
+    "email": "customer570@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3323"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "44131"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00571",
+    "full_name": "Customer 571",
+    "email": "customer571@example.com",
+    "created_at": "05/26/2024",
+    "phones": [
+      "+1-555-8046"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00572",
+    "full_name": "Customer 572",
+    "email": "customer572@example.com",
+    "created_at": "06/18/2023",
+    "phones": [
+      "+1-555-9049"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00573",
+    "full_name": "Customer 573",
+    "email": "customer573@example.com",
+    "created_at": "2023-06-02",
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00574",
+    "full_name": "Customer 574",
+    "email": "customer574@example.com",
+    "created_at": "04/29/2023",
+    "phones": null,
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00575",
+    "full_name": "Customer 575",
+    "email": "customer575@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3025"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": "55823"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00576",
+    "full_name": "Customer 576",
+    "email": "customer576@example.com",
+    "created_at": "2023-07-04",
+    "phones": [
+      "+1-555-5469"
+    ],
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "83825"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00577",
+    "full_name": "Customer 577",
+    "email": "customer577@example.com",
+    "created_at": "2024-03-02",
+    "phones": [
+      "+1-555-2545"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "53077"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00578",
+    "full_name": "Customer 578",
+    "email": "customer578@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-2737"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "52406"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00579",
+    "full_name": "Customer 579",
+    "email": "customer579@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8439"
+    ],
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00580",
+    "full_name": "Customer 580",
+    "email": "customer580@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-6323"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": "84600"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00581",
+    "full_name": "Customer 581",
+    "email": "customer581@example.com",
+    "created_at": "10/21/2024",
+    "phones": [
+      "+1-555-1909"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00582",
+    "full_name": "Customer 582",
+    "email": "customer582@example.com",
+    "created_at": "2023-09-19",
+    "phones": [
+      "+1-555-7535"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "21690"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00583",
+    "full_name": "Customer 583",
+    "email": "customer583@example.com",
+    "created_at": "03/09/2025",
+    "phones": [
+      "+1-555-3525"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00584",
+    "full_name": "Customer 584",
+    "email": "customer584@example.com",
+    "created_at": "04/05/2025",
+    "phones": [
+      "+1-555-3151"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "57060"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00585",
+    "full_name": "Customer 585",
+    "email": "customer585@example.com",
+    "created_at": "04/01/2024",
+    "phones": [
+      "+1-555-7931"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00586",
+    "full_name": "Customer 586",
+    "email": "customer586@example.com",
+    "created_at": "10/07/2024",
+    "phones": null,
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00587",
+    "full_name": "Customer 587",
+    "email": "customer587@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": "74922"
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00588",
+    "full_name": "Customer 588",
+    "email": "customer588@example.com",
+    "created_at": "03/23/2023",
+    "phones": [
+      "+1-555-3093"
+    ],
+    "address": {
+      "city": "Austin",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00589",
+    "full_name": "Customer 589",
+    "email": "customer589@example.com",
+    "created_at": "2023-10-30",
+    "phones": [
+      "+1-555-1738"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": "77294"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00590",
+    "full_name": "Customer 590",
+    "email": "customer590@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-5151"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00591",
+    "full_name": "Customer 591",
+    "email": "customer591@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-3985"
+    ],
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": "61505"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00592",
+    "full_name": "Customer 592",
+    "email": "customer592@example.com",
+    "created_at": "12/22/2024",
+    "phones": [
+      "+1-555-8454"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "yes"
+  },
+  {
+    "customer_id": "CUST-00593",
+    "full_name": "Customer 593",
+    "email": "customer593@example.com",
+    "created_at": "2025-06-11",
+    "phones": [
+      "+1-555-2281"
+    ],
+    "address": {
+      "city": "Boston",
+      "state": "MA",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00594",
+    "full_name": "Customer 594",
+    "email": "customer594@example.com",
+    "created_at": "2024-07-01",
+    "phones": [
+      "+1-555-1217"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00595",
+    "full_name": "Customer 595",
+    "email": "customer595@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8974"
+    ],
+    "address": {
+      "city": "San Francisco",
+      "state": "CA",
+      "zip": ""
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00596",
+    "full_name": "Customer 596",
+    "email": "customer596@example.com",
+    "created_at": "2023-03-31",
+    "phones": null,
+    "address": {
+      "city": "Seattle",
+      "state": "WA",
+      "zip": "24668"
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00597",
+    "full_name": "Customer 597",
+    "email": "customer597@example.com",
+    "created_at": null,
+    "phones": null,
+    "address": {
+      "city": "New York",
+      "state": "NY",
+      "zip": ""
+    },
+    "marketing_opt_in": false
+  },
+  {
+    "customer_id": "CUST-00598",
+    "full_name": "Customer 598",
+    "email": "customer598@example.com",
+    "created_at": "02/27/2025",
+    "phones": null,
+    "address": {
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "65296"
+    },
+    "marketing_opt_in": true
+  },
+  {
+    "customer_id": "CUST-00599",
+    "full_name": "Customer 599",
+    "email": "customer599@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-8947"
+    ],
+    "address": {
+      "city": "Chicago",
+      "state": "IL",
+      "zip": "71799"
+    },
+    "marketing_opt_in": "no"
+  },
+  {
+    "customer_id": "CUST-00600",
+    "full_name": "Customer 600",
+    "email": "customer600@example.com",
+    "created_at": null,
+    "phones": [
+      "+1-555-7418"
+    ],
+    "address": {
+      "city": "Houston",
+      "state": "TX",
+      "zip": ""
+    },
+    "marketing_opt_in": true
+  }
+]
