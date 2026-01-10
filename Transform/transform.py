@@ -12,7 +12,11 @@ def transform(dfs,processed_path):
     False: False,
     "TRUE": True,
     "FALSE": False,
-    }
+    } 
+    
+    Transformed_Data_Path = Path(processed_path)
+    Transformed_Data_Path.mkdir(parents=True, exist_ok=True)
+
     for data_frame in dfs:
           if "customers_raw" in data_frame:
             dfs_transformed[data_frame] = dfs[data_frame].copy()
@@ -27,7 +31,7 @@ def transform(dfs,processed_path):
                 dfs_transformed[data_frame].drop(columns=["address"], inplace=True)
                 dfs_transformed[data_frame] = pd.concat([dfs_transformed[data_frame], data_adress_col], axis=1)
 
-            # Fixing marketing_opt_in col
+      
             
             if "marketing_opt_in" in dfs_transformed[data_frame].columns:
                 dfs_transformed[data_frame]["marketing_opt_in"] = dfs_transformed[data_frame]["marketing_opt_in"].map(map_booleans)
@@ -45,6 +49,7 @@ def transform(dfs,processed_path):
                 dfs_transformed[data_frame]["active"] = dfs_transformed[data_frame]["active"].map(map_booleans)
 
            
+
                if "list_price_raw" in dfs_transformed[data_frame].columns:
                 dfs_transformed[data_frame]["list_price_raw"] = (
                     dfs_transformed[data_frame]["list_price_raw"].astype(str).str.replace("$", "", regex=False)
@@ -71,10 +76,15 @@ def transform(dfs,processed_path):
           elif "orders_raw" in data_frame:
                dfs_transformed[data_frame] = dfs[data_frame].copy()
 
-            
+
                if "order_ts" in dfs_transformed[data_frame].columns:
                 dfs_transformed[data_frame]["order_ts"] = (
                     pd.to_datetime(dfs_transformed[data_frame]["order_ts"], errors="coerce").dt.strftime("%Y-%m-%d %H:%M:%S")
+                )
+
+               if "product_sku" in dfs_transformed[data_frame].columns:
+                dfs_transformed[data_frame]["product_sku"] = (
+                    dfs_transformed[data_frame]["product_sku"].astype(str).str.replace("sku", "SKU", regex=False)
                 )
 
            
@@ -105,18 +115,19 @@ def transform(dfs,processed_path):
                if "order_status" in dfs_transformed[data_frame].columns:
                 dfs_transformed[data_frame]["order_status"] = dfs_transformed[data_frame]["order_status"].astype(str).str.title()
 
-          Transformed_Data_Path = Path(processed_path)
+    dfs_transformed_renamed = {}
+        
+    for name, df in dfs_transformed.items():
+                new_name = (
+                 name.replace("raw", "transformed").replace(".csv", "").replace(".json", "")
+                )
+                dfs_transformed_renamed[new_name] = df 
 
-          
-          Transformed_Data_Path.mkdir(parents=True, exist_ok=True)
+    dfs_transformed = dfs_transformed_renamed
 
-          for name, df in dfs_transformed.items():
-               new_name = (
-               name.replace("raw", "transformed")
-               .replace(".csv", "")
-               .replace(".json", "")
-               )
-               file_path = Transformed_Data_Path / f"{new_name}.csv"
+    for name,df in dfs_transformed.items():
+            
+               file_path = Transformed_Data_Path / f"{name}.csv"
                df.to_csv(file_path, index=False)
                
     return dfs_transformed
