@@ -3,8 +3,8 @@ import pandas as pd
 import json 
 
 
-def extract(Source_Path):
-    Raw_Data=Path(Source_Path)
+def extract(source_path):
+    Raw_Data=Path(source_path)
     files=[]
     for x in Raw_Data.iterdir():
           if x.is_file():
@@ -16,8 +16,7 @@ def extract(Source_Path):
                     json_reader = json.load(file)
                     dfs[data_files.name] = pd.DataFrame(json_reader)
           elif data_files.suffix.lower() == ".csv":  
-               dfs[data_files.name] = pd.read_csv(data_files, dtype=str)
-    print(f"Data Extracted! from {Source_Path}. Dataframe has been created, containing:{dfs.keys()}")
+               dfs[data_files.name] = pd.read_csv(data_files)
     return dfs
 
 
